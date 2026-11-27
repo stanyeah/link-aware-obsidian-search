@@ -1,0 +1,41 @@
+# id	type	query	intended_target (known-item only, NOT a judgment)
+q01	known	undo note delete	Plugins/File recovery
+q02	known	import notes from notion	Import notes/Import from Notion
+q03	known	what is refund policy	Licenses and payment/Refund policy
+q04	known	student discount	Licenses and payment/Education and non-profit discount
+q05	known	make those colored info boxes in a note	Editing and formatting/Callouts
+q06	known	give a note a second name so links still find it	Linking notes and files/Aliases
+q07	known	use my own website address for my published site	Obsidian Publish/Custom domains
+q08	known	older versions of a synced file	Obsidian Sync/Version history
+q09	known	set keyboard shortcuts for commands	User interface/Hotkeys
+q10	known	multi line editing	Editing and formatting/Multiple cursors
+q11	known	open note in new window	User interface/Pop-out windows
+q12	known	checking which notes link to my current one	Plugins/Backlinks
+q13	known	autogenerate daily note	Plugins/Daily notes
+q14	known	jump to a file by typing its name	Plugins/Quick switcher
+q15	known	obsidian settings file location	Files and folders/Configuration folder
+q16	known	save a webpage into my vault from the browser	Obsidian Web Clipper/Clip web pages
+q17	known	infinite whiteboard for notes	Plugins/Canvas
+q18	known	two step login	Obsidian/2-factor authentication
+q19	known	collapse heading	Editing and formatting/Folding
+q20	known	open a note from a link in another app	Extending Obsidian/Obsidian URI
+q21	known	kanban board of notes	Bases/Layouts/Kanban view
+q22	known	note word count	Plugins/Word count
+q23	known	change font size and dark mode	User interface/Appearance
+q24	known	turn a note into a presentation	Plugins/Slides
+q25	topic	startup guide
+q26	topic	note encryption and privacy
+q27	topic	obsidian on phone
+q28	topic	customize how obsidian looks
+q29	topic	organize notes with metadata
+q30	topic	importing notes from other apps
+q31	topic	sharing my notes as a website
+q32	topic	sync isnt working
+q33	topic	linking notes together
+q34	topic	add images/pdfs to notes
+q35	topic	obsidian addons
+q36	topic	make a database out of my notes
+q37	topic	using obsidian with my team at work
+q38	topic	back up my vault
+q39	topic	templates for new notes
+q40	topic	markdown formatting cheat sheet

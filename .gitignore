@@ -1,0 +1,17 @@
+# Evaluation vault is downloaded by download_data.py, not redistributed
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.obsidian/
+.vscode/
+
+# Scratch copies
+pool_old.json
+queries_draft.tsv
