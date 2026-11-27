@@ -1,0 +1,38 @@
+40 queries (24 known-item, 16 topic) from queries.tsv; 1096 judgments from qrels_claude.tsv
+no note graded 2 (left out of MRR): q35
+
+Summary: each family at its best setting; LOO = setting chosen without the scored query
+method                     ver       setting  nDCG@10    MRR  known  topic    LOO  vs BM25      p     W/L/T  judged
+BM25 (plain)               v1              -    0.565  0.531  0.600  0.514  0.565   +0.029  0.177   19/6/15    100%
+BM25                       v3              -    0.536  0.495  0.600  0.441  0.536   +0.000    nan         -    100%
+PageRank                   v1          a=0.2    0.539  0.487  0.594  0.456  0.516   -0.020  0.235   13/9/18    100%
+HITS                       v2          a=0.2    0.537  0.510  0.588  0.459  0.509   -0.027  0.008   2/10/28    100%
+PRF gated                  v2              -    0.520  0.425  0.588  0.417  0.520   -0.017  0.277   6/11/23    100%
+Dense                      v3              -    0.629  0.608  0.603  0.668  0.629   +0.093  0.115   22/16/2    100%
+Hybrid                     v3          l=0.7    0.687  0.635  0.693  0.679  0.687   +0.151  0.002   24/13/3    100%
+Hybrid + HITS              v3          a=0.1    0.655  0.592  0.677  0.622  0.635   +0.099  0.016   25/10/5    100%
+Hybrid + PRF gated         v3              -    0.624  0.545  0.671  0.553  0.624   +0.088  0.013   22/10/8    100%
+Hybrid + PRF gated + HITS  v3          a=0.2    0.645  0.587  0.666  0.614  0.627   +0.091  0.020    24/9/7    100%
+  vs BM25 / p / W/L/T: LOO scores vs BM25 with heading weights + prefix matching (paired randomization test, 10k trials)
+  combined dense families use lambda=0.5 (fixed in advance)
+
+On top of dense retrieval: does adding links or link-gated feedback help? (LOO nDCG@10)
+  Hybrid + HITS               vs Hybrid (lambda=0.5)          -0.012 (p=0.454, W/L/T 15/10/15)
+  Hybrid + PRF gated          vs Hybrid (lambda=0.5)          -0.023 (p=0.163, W/L/T 7/12/21)
+  Hybrid + PRF gated + HITS   vs Hybrid + PRF gated           +0.003 (p=0.862, W/L/T 16/14/10)
+
+Feedback gate: fired on 24 of 40 queries; where it fired, nDCG changed by -0.028 on average (helped 6, hurt 11)
+
+Largest losses vs BM25 for the best v3 method (Hybrid (lambda=0.7))
+  q19 "collapse heading"  nDCG 1.00 -> 0.63
+      moved up (not relevant): Views, Settings, Style guide   dropped out of top 10 (relevant): -
+  q05 "make those colored info boxes in a note"  nDCG 0.33 -> 0.00
+      moved up (not relevant): PDFs, Canvas, Basic formatting syntax   dropped out of top 10 (relevant): Callouts
+  q10 "multi line editing"  nDCG 1.00 -> 0.69
+      moved up (not relevant): Filters, Settings, Views and editing mode   dropped out of top 10 (relevant): -
+  q03 "what is refund policy"  nDCG 0.96 -> 0.66
+      moved up (not relevant): Education and non-profit discount, Frequently asked questions, Interpreter   dropped out of top 10 (relevant): -
+  q09 "set keyboard shortcuts for commands"  nDCG 0.97 -> 0.81
+      moved up (not relevant): Style guide, Clip web pages, Folding   dropped out of top 10 (relevant): -
+
+plot saved: results_orig40_claude/alpha_sweep.png

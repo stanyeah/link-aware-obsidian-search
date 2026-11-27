@@ -1,50 +1,84 @@
-"""The method configurations that pool.py and evaluate.py compare.
+"""The method configurations that pool.py and evaluate.py compare (v3).
 
-A "family" is one method; families with a link prior are run over a grid of
-alpha values (the weight on the link score).
+A "family" is one method. Families with a link score are run over a grid of
+alpha values (weight on the link score); the "Hybrid" family is run over a grid
+of lambda values (weight on dense retrieval). Families that combine dense
+retrieval with links or feedback use a fixed lambda (LAM_FIXED), chosen before
+any results were seen, so that judging stays manageable.
+
+Every family uses BM25 with heading weights + prefix matching ("plus"), except
+"BM25 (plain)", the v1/v2 lexical baseline kept for comparison. v2 families
+that did not help (in-degree, always-on feedback) are left out; their results
+are in the v2 commit.
 """
-
 
 from __future__ import annotations
 
 from dataclasses import dataclass
 
-ALPHAS = [0.05, 0.1, 0.15, 0.2, 0.25, 0.3]  # v1 showed alpha > 0.3 only hurts
+ALPHAS = [0.05, 0.1, 0.2]      # link weight grid
+LAMBDAS = [0.3, 0.5, 0.7]      # dense weight grid for the Hybrid family
+LAM_FIXED = 0.5                # dense weight inside the combined families
 
 
 @dataclass(frozen=True)
 class Run:
     family: str
-    prior: str = "none"   # none | indegree | pagerank | hits
+    prior: str = "none"    # none | indegree | pagerank | hits
     alpha: float = 0.0
-    prf: str = "off"      # off | always | gated
+    prf: str = "off"       # off | always | gated
+    lexical: str = "plus"  # plus = heading weights + prefix matching; plain = v1 BM25
+    lam: float = 0.0       # dense weight: 0 = BM25 only, 1 = dense only
 
     @property
     def label(self) -> str:
-        return self.family if self.alpha == 0 else f"{self.family} @{self.alpha}"
+        params = []
+        if FAMILIES[self.family]["sweep"] == "lam":
+            params.append(f"lambda={self.lam}")
+        if self.prior != "none":
+            params.append(f"alpha={self.alpha}")
+        return self.family + (f" ({', '.join(params)})" if params else "")
+
+    @property
+    def needs_dense(self) -> bool:
+        return self.lam > 0
 
 
-# family -> (prior, prf mode, version it belongs to)
+# family -> settings; "sweep" says which parameter varies ("alpha", "lam" or None)
 FAMILIES = {
-    "BM25":             ("none", "off", "baseline"),
-    "In-degree":        ("indegree", "off", "v1"),
-    "PageRank":         ("pagerank", "off", "v1"),
-    "HITS":             ("hits", "off", "v2"),
-    "PRF always":       ("none", "always", "v2"),
-    "PRF gated":        ("none", "gated", "v2"),
-    "PRF gated + HITS": ("hits", "gated", "v2"),
+    "BM25 (plain)":              dict(version="v1", lexical="plain", sweep=None),
+    "BM25":                      dict(version="v3", sweep=None),
+    "PageRank":                  dict(version="v1", prior="pagerank", sweep="alpha"),
+    "HITS":                      dict(version="v2", prior="hits", sweep="alpha"),
+    "PRF gated":                 dict(version="v2", prf="gated", sweep=None),
+    "Dense":                     dict(version="v3", lam=1.0, sweep=None),
+    "Hybrid":                    dict(version="v3", sweep="lam"),
+    "Hybrid + HITS":             dict(version="v3", lam=LAM_FIXED, prior="hits", sweep="alpha"),
+    "Hybrid + PRF gated":        dict(version="v3", lam=LAM_FIXED, prf="gated", sweep=None),
+    "Hybrid + PRF gated + HITS": dict(version="v3", lam=LAM_FIXED, prf="gated", prior="hits",
+                                      sweep="alpha"),
 }
 
-# alpha = 0 version of each family (what leave-one-out may fall back to)
-BASE_OF = {"In-degree": "BM25", "PageRank": "BM25", "HITS": "BM25",
-           "PRF gated + HITS": "PRF gated"}
+# the alpha = 0 version of each link family (leave-one-out may fall back to it)
+BASE = {
+    "PageRank": Run("BM25"),
+    "HITS": Run("BM25"),
+    "Hybrid + HITS": Run("Hybrid", lam=LAM_FIXED),
+    "Hybrid + PRF gated + HITS": Run("Hybrid + PRF gated", prf="gated", lam=LAM_FIXED),
+}
 
 
-def all_runs(alphas: list[float] = ALPHAS) -> list[Run]:
-    out = []
-    for fam, (prior, prf, _) in FAMILIES.items():
-        if prior == "none":
-            out.append(Run(fam, prior, 0.0, prf))
-        else:
-            out += [Run(fam, prior, a, prf) for a in alphas]
-    return out
+def family_runs(fam: str) -> list[Run]:
+    spec = FAMILIES[fam]
+    base = dict(prior=spec.get("prior", "none"), prf=spec.get("prf", "off"),
+                lexical=spec.get("lexical", "plus"), lam=spec.get("lam", 0.0))
+    if spec["sweep"] == "alpha":
+        return [Run(fam, alpha=a, **base) for a in ALPHAS]
+    if spec["sweep"] == "lam":
+        return [Run(fam, **{**base, "lam": l}) for l in LAMBDAS]
+    return [Run(fam, **base)]
+
+
+def all_runs(dense: bool = True) -> list[Run]:
+    runs = [r for fam in FAMILIES for r in family_runs(fam)]
+    return runs if dense else [r for r in runs if not r.needs_dense]

@@ -1,0 +1,21 @@
+run,family,version,alpha,lambda,ndcg10,mrr,ndcg10_known,ndcg10_topic,judged10
+BM25 (plain),BM25 (plain),v1,0.0,0.0,0.5655,0.5314,0.5996,0.5144,1.0
+BM25,BM25,v3,0.0,0.0,0.5362,0.4949,0.6,0.4406,1.0
+PageRank (alpha=0.05),PageRank,v1,0.05,0.0,0.5303,0.4794,0.5915,0.4386,1.0
+PageRank (alpha=0.1),PageRank,v1,0.1,0.0,0.5315,0.4799,0.589,0.4454,1.0
+PageRank (alpha=0.2),PageRank,v1,0.2,0.0,0.5387,0.4869,0.5941,0.4555,1.0
+HITS (alpha=0.05),HITS,v2,0.05,0.0,0.5253,0.4837,0.5857,0.4348,1.0
+HITS (alpha=0.1),HITS,v2,0.1,0.0,0.5258,0.4826,0.5818,0.4417,1.0
+HITS (alpha=0.2),HITS,v2,0.2,0.0,0.5366,0.5099,0.5884,0.4589,1.0
+PRF gated,PRF gated,v2,0.0,0.0,0.5196,0.4251,0.5878,0.4172,1.0
+Dense,Dense,v3,0.0,1.0,0.6291,0.6076,0.6033,0.6678,1.0
+Hybrid (lambda=0.3),Hybrid,v3,0.0,0.3,0.5909,0.5223,0.6404,0.5168,1.0
+Hybrid (lambda=0.5),Hybrid,v3,0.0,0.5,0.6468,0.6079,0.6702,0.6116,1.0
+Hybrid (lambda=0.7),Hybrid,v3,0.0,0.7,0.6872,0.6349,0.6927,0.6789,1.0
+Hybrid + HITS (alpha=0.05),Hybrid + HITS,v3,0.05,0.5,0.6457,0.5938,0.6655,0.6161,1.0
+Hybrid + HITS (alpha=0.1),Hybrid + HITS,v3,0.1,0.5,0.6551,0.5916,0.6769,0.6224,1.0
+Hybrid + HITS (alpha=0.2),Hybrid + HITS,v3,0.2,0.5,0.6534,0.6159,0.6519,0.6556,1.0
+Hybrid + PRF gated,Hybrid + PRF gated,v3,0.0,0.5,0.6239,0.5452,0.6712,0.553,1.0
+Hybrid + PRF gated + HITS (alpha=0.05),Hybrid + PRF gated + HITS,v3,0.05,0.5,0.6257,0.549,0.6618,0.5716,1.0
+Hybrid + PRF gated + HITS (alpha=0.1),Hybrid + PRF gated + HITS,v3,0.1,0.5,0.6425,0.5623,0.6833,0.5813,1.0
+Hybrid + PRF gated + HITS (alpha=0.2),Hybrid + PRF gated + HITS,v3,0.2,0.5,0.6454,0.5871,0.6661,0.6143,1.0

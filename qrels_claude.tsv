@@ -4,10 +4,16 @@
 q01	Bases/Layouts/Table view	0
 q01	Contributing to Obsidian/Style guide	0
 q01	Editing and formatting/Editing shortcuts	0
+q01	Editing and formatting/Find and replace	0
 q01	Editing and formatting/Properties	0
 q01	Extending Obsidian/Obsidian CLI	0
 q01	Files and folders/Manage notes	1
+q01	Getting started/Glossary	0
+q01	Import notes/Import from Evernote	0
+q01	Import notes/Import from Microsoft OneNote	0
 q01	Obsidian Publish/Manage sites	0
+q01	Obsidian Publish/Permalinks	0
+q01	Obsidian Publish/Publish your content	0
 q01	Obsidian Sync/Frequently asked questions	0
 q01	Obsidian Sync/Plans and storage limits	0
 q01	Obsidian Sync/Security and privacy	0
@@ -20,6 +26,7 @@ q01	Plugins/Canvas	0
 q01	Plugins/Core plugins	0
 q01	Plugins/File explorer	0
 q01	Plugins/File recovery	2
+q01	User interface/More options menu	0
 q01	User interface/Settings	0
 q02	Editing and formatting/Attachments	0
 q02	Editing and formatting/Properties	0
@@ -31,7 +38,9 @@ q02	Import notes/Import from Airtable	0
 q02	Import notes/Import from Apple Notes	0
 q02	Import notes/Import from Bear	0
 q02	Import notes/Import from Craft	0
+q02	Import notes/Import from Evernote	0
 q02	Import notes/Import from Google Keep	0
+q02	Import notes/Import from Microsoft OneNote	0
 q02	Import notes/Import from Notion	2
 q02	Import notes/Import from Samsung Notes	0
 q02	Import notes/Import from Tomboy and Gnote	0
@@ -45,17 +54,27 @@ q02	Obsidian Web Clipper/Templates	0
 q02	Plugins/Core plugins	0
 q02	User interface/Settings	0
 q03	Extending Obsidian/Plugin security	0
+q03	Getting started/Back up your Obsidian files	0
 q03	Help and support	0
 q03	Licenses and payment/Education and non-profit discount	0
 q03	Licenses and payment/Introduction to licenses and payment	1
 q03	Licenses and payment/Obsidian Credit	0
 q03	Licenses and payment/Refund policy	2
+q03	Licenses and payment/Sales tax	0
 q03	Obsidian Publish/Security and privacy	0
 q03	Obsidian Sync/Frequently asked questions	0
 q03	Obsidian Sync/Status icon and messages	0
+q03	Obsidian Sync/Sync settings and selective syncing	0
+q03	Obsidian Sync/Troubleshoot Obsidian Sync	0
+q03	Obsidian Sync/Version history	0
+q03	Obsidian Web Clipper/Interpreter	0
 q03	Obsidian Web Clipper/Introduction to Obsidian Web Clipper	0
+q03	Obsidian Web Clipper/Logic	0
+q03	Plugins/File recovery	0
 q03	Teams/Commercial license	0
 q03	Teams/Obsidian for teams	0
+q04	Bases/Formulas	0
+q04	Bases/Functions	0
 q04	Extending Obsidian/Community directory	0
 q04	Help and support	0
 q04	Licenses and payment/Catalyst license	0
@@ -65,38 +84,58 @@ q04	Licenses and payment/Obsidian Credit	0
 q04	Licenses and payment/Refund policy	0
 q04	Licenses and payment/Sales tax	0
 q04	Obsidian Sync/Frequently asked questions	0
+q04	Obsidian Sync/Plans and storage limits	0
 q04	Obsidian Sync/Status icon and messages	0
+q04	Obsidian Sync/Version history	0
+q04	Obsidian Web Clipper/Variables	0
+q04	Plugins/Search	0
 q04	Teams/Commercial license	0
+q04	Teams/Security considerations for teams	0
+q04	User interface/More options menu	0
 q05	Bases/Introduction to Bases	0
 q05	Bases/Layouts/Cards view	0
 q05	Bases/Layouts/Kanban view	0
 q05	Contributing to Obsidian/Style guide	0
 q05	Editing and formatting/Basic formatting syntax	0
 q05	Editing and formatting/Callouts	2
+q05	Editing and formatting/Properties	0
 q05	Extending Obsidian/CSS snippets	0
 q05	Extending Obsidian/Community plugins	0
+q05	Extending Obsidian/Obsidian CLI	0
+q05	Getting started/Create your first note	0
 q05	Help and support	0
+q05	Import notes/Import from Microsoft OneNote	0
 q05	Import notes/Import from Samsung Notes	0
+q05	Import notes/Importer templates	0
 q05	Licenses and payment/Introduction to licenses and payment	0
+q05	Linking notes and files/Embed files	0
 q05	Linking notes and files/Internal links	0
 q05	Linking notes and files/PDFs	0
+q05	Obsidian Web Clipper/Filters	0
+q05	Obsidian Web Clipper/Highlighter	0
 q05	Plugins/Canvas	0
 q05	Plugins/Graph view	0
 q05	User interface/Appearance	0
 q05	User interface/Settings	0
 q06	Bases/Bases syntax	0
+q06	Bases/Formulas	0
+q06	Bases/Functions	0
 q06	Bases/Layouts/Map view	0
 q06	Contributing to Obsidian/Style guide	0
 q06	Editing and formatting/Advanced formatting syntax	0
 q06	Editing and formatting/Basic formatting syntax	0
 q06	Editing and formatting/Properties	1
+q06	Files and folders/Manage notes	0
 q06	Getting started/Glossary	1
 q06	Getting started/Link notes	0
+q06	Import notes/Import from Evernote	0
+q06	Import notes/Import from Logseq	0
 q06	Import notes/Import from Notion	0
 q06	Licenses and payment/Education and non-profit discount	0
 q06	Licenses and payment/Refund policy	0
 q06	Linking notes and files/Aliases	2
 q06	Linking notes and files/Internal links	1
+q06	Obsidian Publish/Permalinks	0
 q06	Obsidian Publish/Publish your content	0
 q06	Obsidian Sync/Troubleshoot Obsidian Sync	0
 q06	Obsidian Web Clipper/Filters	0
@@ -104,20 +143,28 @@ q06	Obsidian/About Obsidian	0
 q06	Plugins/Backlinks	0
 q06	Plugins/Command palette	0
 q06	Plugins/Core plugins	0
+q06	Plugins/Outgoing links	0
+q06	Plugins/Quick switcher	0
 q06	Plugins/Search	0
 q06	User interface/Hotkeys	0
+q06	User interface/More options menu	0
 q06	User interface/Settings	0
 q07	Editing and formatting/Properties	0
 q07	Obsidian Publish/Analytics	0
 q07	Obsidian Publish/Custom domains	2
 q07	Obsidian Publish/Customize your site	0
+q07	Obsidian Publish/Headless Publish	0
 q07	Obsidian Publish/Introduction to Obsidian Publish	1
 q07	Obsidian Publish/Manage sites	1
 q07	Obsidian Publish/Permalinks	0
+q07	Obsidian Publish/Publish limitations	0
+q07	Obsidian Publish/Publish your content	0
+q07	Obsidian Publish/SEO	0
 q07	Obsidian Publish/Security and privacy	0
 q07	Obsidian Publish/Set up Obsidian Publish	0
 q07	Obsidian Publish/Troubleshoot Obsidian Publish	0
 q07	Obsidian Web Clipper/Variables	0
+q07	Obsidian/Obsidian for iOS and iPadOS	0
 q07	Plugins/Core plugins	0
 q07	Plugins/File explorer	0
 q07	Teams/Commercial license	0
@@ -125,10 +172,13 @@ q07	Teams/Publishing for teams	0
 q07	User interface/More options menu	0
 q07	User interface/Settings	0
 q08	Extending Obsidian/Obsidian CLI	0
+q08	Getting started/Back up your Obsidian files	0
+q08	Getting started/Sync your notes across devices	0
 q08	Getting started/Update Obsidian	0
 q08	Import notes/Import from Apple Notes	0
 q08	Obsidian Sync/Collaborate on a shared vault	0
 q08	Obsidian Sync/Frequently asked questions	0
+q08	Obsidian Sync/Headless Sync	0
 q08	Obsidian Sync/Introduction to Obsidian Sync	1
 q08	Obsidian Sync/Local and remote vaults	0
 q08	Obsidian Sync/Plans and storage limits	1
@@ -140,6 +190,7 @@ q08	Obsidian Sync/Sync settings and selective syncing	0
 q08	Obsidian Sync/Troubleshoot Obsidian Sync	0
 q08	Obsidian Sync/Upgrade Sync encryption	0
 q08	Obsidian Sync/Version history	2
+q08	Obsidian/About Obsidian	0
 q08	Plugins/Command palette	0
 q08	Plugins/Core plugins	0
 q08	Plugins/File recovery	1
@@ -147,8 +198,10 @@ q08	User interface/Settings	0
 q09	Contributing to Obsidian/Style guide	0
 q09	Editing and formatting/Editing shortcuts	1
 q09	Editing and formatting/Find and replace	0
+q09	Editing and formatting/Folding	0
 q09	Extending Obsidian/Community plugins	0
 q09	Extending Obsidian/Obsidian CLI	0
+q09	Getting started/Glossary	0
 q09	Getting started/Mobile app	0
 q09	Obsidian Sync/Introduction to Obsidian Sync	0
 q09	Obsidian Web Clipper/Clip web pages	0
@@ -159,16 +212,20 @@ q09	Plugins/Templates	0
 q09	User interface/Hotkeys	2
 q09	User interface/Settings	1
 q09	User interface/Tabs	0
+q10	Bases/Formulas	0
+q10	Contributing to Obsidian/Style guide	0
 q10	Editing and formatting/Basic formatting syntax	0
 q10	Editing and formatting/Callouts	0
 q10	Editing and formatting/Editing shortcuts	1
 q10	Editing and formatting/HTML content	0
 q10	Editing and formatting/Multiple cursors	2
 q10	Editing and formatting/Properties	0
+q10	Editing and formatting/Views and editing mode	0
 q10	Extending Obsidian/Community plugins	0
 q10	Extending Obsidian/Obsidian CLI	0
 q10	Extending Obsidian/Skills	0
 q10	Import notes/Import from Notion	0
+q10	Import notes/Importer templates	0
 q10	Linking notes and files/Internal links	0
 q10	Obsidian Publish/Manage sites	0
 q10	Obsidian Sync/Introduction to Obsidian Sync	0
@@ -179,18 +236,27 @@ q10	Plugins/Core plugins	0
 q10	Plugins/Graph view	0
 q10	User interface/Hotkeys	0
 q10	User interface/Settings	0
+q11	Contributing to Obsidian/Style guide	0
+q11	Editing and formatting/Find and replace	0
 q11	Extending Obsidian/Obsidian URI	0
+q11	Extending Obsidian/Skills	0
 q11	Files and folders/How Obsidian stores data	0
 q11	Files and folders/Manage notes	0
 q11	Files and folders/Manage vaults	0
+q11	Getting started/Create your first note	0
 q11	Getting started/Glossary	0
+q11	Getting started/Mobile app	0
 q11	Getting started/Sync your notes across devices	0
+q11	Import notes/Import from Evernote	0
+q11	Import notes/Import from Microsoft OneNote	0
 q11	Obsidian Publish/Customize your site	0
 q11	Obsidian Sync/Set up Obsidian Sync	0
 q11	Obsidian Sync/Troubleshoot Obsidian Sync	0
 q11	Obsidian Sync/Version history	0
+q11	Obsidian Web Clipper/Interpreter	0
 q11	Plugins/Command palette	0
 q11	Plugins/File explorer	1
+q11	Plugins/Quick switcher	0
 q11	Plugins/Search	0
 q11	User interface/Appearance	0
 q11	User interface/Drag and drop	0
@@ -202,28 +268,46 @@ q11	User interface/Tabs	1
 q12	Bases/Bases syntax	0
 q12	Bases/Formulas	0
 q12	Bases/Functions	0
+q12	Bases/Layouts/Table view	0
+q12	Editing and formatting/Basic formatting syntax	0
 q12	Editing and formatting/Editing shortcuts	0
 q12	Editing and formatting/Properties	0
 q12	Extending Obsidian/CSS snippets	0
 q12	Extending Obsidian/Community directory	0
 q12	Extending Obsidian/Community plugins	0
 q12	Extending Obsidian/Obsidian CLI	0
+q12	Getting started/Link notes	1
 q12	Getting started/Update Obsidian	0
+q12	Import notes/Import from Microsoft OneNote	0
 q12	Licenses and payment/Education and non-profit discount	0
+q12	Linking notes and files/Aliases	0
+q12	Linking notes and files/Internal links	0
+q12	Obsidian Publish/Permalinks	0
 q12	Obsidian Sync/Set up Obsidian Sync	0
 q12	Obsidian Sync/Troubleshoot Obsidian Sync	0
+q12	Obsidian Sync/Version history	0
 q12	Obsidian Web Clipper/Filters	0
 q12	Obsidian Web Clipper/Logic	0
 q12	Obsidian/About Obsidian	0
+q12	Obsidian/Obsidian for iOS and iPadOS	0
 q12	Plugins/Backlinks	2
 q12	Plugins/Core plugins	0
+q12	Plugins/Outgoing links	1
+q12	Plugins/Quick switcher	0
 q12	Plugins/Random note	0
+q12	User interface/More options menu	0
 q12	User interface/Settings	0
 q13	Editing and formatting/Properties	0
 q13	Extending Obsidian/Obsidian CLI	0
 q13	Extending Obsidian/Obsidian Headless	0
 q13	Extending Obsidian/Obsidian URI	0
+q13	Getting started/Create your first note	0
+q13	Getting started/Link notes	0
+q13	Getting started/Mobile app	0
+q13	Import notes/Import from Evernote	0
 q13	Import notes/Import from Logseq	0
+q13	Import notes/Import from Microsoft OneNote	0
+q13	Obsidian Publish/Social media link previews	0
 q13	Obsidian Sync/Set up Obsidian Sync	0
 q13	Obsidian Sync/Sync settings and selective syncing	0
 q13	Obsidian Sync/Troubleshoot Obsidian Sync	0
@@ -234,6 +318,7 @@ q13	Obsidian/Obsidian for iOS and iPadOS	0
 q13	Plugins/Core plugins	0
 q13	Plugins/Daily notes	2
 q13	Plugins/Templates	1
+q13	Plugins/Unique note creator	1
 q13	User interface/Settings	0
 q14	Bases/Bases syntax	0
 q14	Bases/Formulas	0
@@ -241,11 +326,20 @@ q14	Bases/Functions	0
 q14	Bases/Introduction to Bases	0
 q14	Bases/Layouts/Map view	0
 q14	Bases/Views	0
+q14	Contributing to Obsidian/Developers	0
+q14	Contributing to Obsidian/Style guide	0
+q14	Editing and formatting/Editing shortcuts	0
 q14	Editing and formatting/Properties	0
 q14	Extending Obsidian/Obsidian CLI	0
+q14	Files and folders/Accepted file formats	0
 q14	Files and folders/Configuration folder	0
+q14	Files and folders/Manage notes	0
 q14	Getting started/Mobile app	0
+q14	Import notes/Import from Logseq	0
+q14	Linking notes and files/Aliases	0
+q14	Linking notes and files/Embed files	0
 q14	Linking notes and files/Internal links	0
+q14	Obsidian Sync/Status icon and messages	0
 q14	Obsidian Sync/Troubleshoot Obsidian Sync	0
 q14	Obsidian Web Clipper/Variables	0
 q14	Obsidian/Obsidian for Android	0
@@ -257,9 +351,17 @@ q14	Plugins/File recovery	0
 q14	Plugins/Quick switcher	2
 q14	Plugins/Search	1
 q14	Plugins/Slash commands	0
+q14	User interface/Drag and drop	0
+q14	User interface/More options menu	0
+q14	User interface/Pop-out windows	0
 q14	User interface/Settings	0
+q15	Contributing to Obsidian/Style guide	0
 q15	Editing and formatting/Attachments	0
+q15	Extending Obsidian/Obsidian CLI	0
+q15	Extending Obsidian/Obsidian URI	0
 q15	Files and folders/Configuration folder	2
+q15	Files and folders/How Obsidian stores data	1
+q15	Files and folders/Manage notes	0
 q15	Files and folders/Manage vaults	1
 q15	Getting started/Import notes	0
 q15	Getting started/Sync your notes across devices	0
@@ -269,8 +371,11 @@ q15	Import notes/Import Textbundle files	0
 q15	Import notes/Import from Apple Journal	0
 q15	Import notes/Import from Bear	0
 q15	Import notes/Import from Evernote	0
+q15	Import notes/Import from Logseq	0
 q15	Import notes/Import from Roam Research	0
 q15	Import notes/Import from Tomboy and Gnote	0
+q15	Obsidian Publish/Manage sites	0
+q15	Obsidian Publish/Troubleshoot Obsidian Publish	0
 q15	Obsidian Sync/Local and remote vaults	1
 q15	Obsidian Sync/Security and privacy	0
 q15	Obsidian Sync/Set up Obsidian Sync	0
@@ -282,13 +387,20 @@ q15	Plugins/Core plugins	0
 q15	Plugins/Daily notes	0
 q15	Plugins/File explorer	0
 q15	Plugins/File recovery	0
+q15	Plugins/Search	0
 q15	Teams/Deploy Obsidian across your team	1
+q15	User interface/Appearance	0
+q15	User interface/More options menu	0
 q15	User interface/Settings	0
 q16	Contributing to Obsidian/Developers	0
 q16	Editing and formatting/Attachments	0
 q16	Editing and formatting/Properties	0
 q16	Extending Obsidian/CSS snippets	0
 q16	Extending Obsidian/Community plugins	0
+q16	Extending Obsidian/Obsidian CLI	0
+q16	Extending Obsidian/Obsidian URI	0
+q16	Files and folders/How Obsidian stores data	0
+q16	Files and folders/Manage vaults	0
 q16	Getting started/Create a vault	0
 q16	Home	0
 q16	Import notes/Import from Microsoft OneNote	0
@@ -303,19 +415,26 @@ q16	Obsidian Web Clipper/Variables	0
 q16	Plugins/Canvas	0
 q16	Plugins/Core plugins	0
 q16	Plugins/Web viewer	1
+q16	User interface/Drag and drop	0
 q16	User interface/Hotkeys	0
 q16	User interface/Settings	0
 q16	User interface/Tabs	0
+q17	Bases/Bases syntax	0
 q17	Bases/Layouts/Map view	0
 q17	Contributing to Obsidian/Developers	0
+q17	Editing and formatting/Basic formatting syntax	0
 q17	Editing and formatting/Editing shortcuts	0
+q17	Editing and formatting/Multiple cursors	0
 q17	Editing and formatting/Properties	0
+q17	Extending Obsidian/Obsidian CLI	0
 q17	Files and folders/Manage notes	0
 q17	Files and folders/Symbolic links and junctions	0
 q17	Getting started/Import notes	0
 q17	Getting started/Link notes	0
 q17	Import notes/Import from Airtable	0
+q17	Import notes/Import from Evernote	0
 q17	Import notes/Import from Logseq	0
+q17	Import notes/Import from Microsoft OneNote	0
 q17	Import notes/Importer	0
 q17	Linking notes and files/Embed files	0
 q17	Linking notes and files/Internal links	0
@@ -329,8 +448,11 @@ q17	Plugins/Canvas	2
 q17	Plugins/Core plugins	0
 q17	Plugins/Daily notes	0
 q17	Plugins/File explorer	0
+q17	Plugins/Graph view	0
 q17	Plugins/Note composer	0
+q17	Plugins/Quick switcher	0
 q17	Plugins/Search	0
+q17	Plugins/Unique note creator	0
 q17	User interface/More options menu	0
 q17	User interface/Settings	0
 q17	User interface/Tabs	0
@@ -338,11 +460,15 @@ q18	Editing and formatting/Basic formatting syntax	0
 q18	Editing and formatting/Properties	0
 q18	Extending Obsidian/CSS snippets	0
 q18	Extending Obsidian/Obsidian Headless	0
+q18	Getting started/Back up your Obsidian files	0
 q18	Getting started/Link notes	0
 q18	Import notes/Import from Airtable	0
 q18	Import notes/Import from Microsoft OneNote	0
 q18	Licenses and payment/Education and non-profit discount	0
+q18	Obsidian Publish/Manage sites	0
+q18	Obsidian Publish/Security and privacy	0
 q18	Obsidian Publish/Set up Obsidian Publish	0
+q18	Obsidian Sync/Headless Sync	0
 q18	Obsidian Sync/Local and remote vaults	0
 q18	Obsidian Sync/Plans and storage limits	0
 q18	Obsidian Sync/Security and privacy	0
@@ -353,41 +479,55 @@ q18	Obsidian Sync/Troubleshoot Obsidian Sync	0
 q18	Obsidian Sync/Version history	0
 q18	Obsidian/2-factor authentication	2
 q18	Obsidian/Early access versions	0
+q18	Plugins/Canvas	0
 q18	Plugins/Core plugins	0
 q18	Plugins/Search	0
 q18	Teams/Commercial license	0
+q18	Teams/Security considerations for teams	0
 q18	User interface/Appearance	0
 q19	Bases/Views	0
 q19	Contributing to Obsidian/Style guide	0
 q19	Editing and formatting/Basic formatting syntax	0
 q19	Editing and formatting/Callouts	0
 q19	Editing and formatting/Folding	2
+q19	Extending Obsidian/Obsidian CLI	0
 q19	Linking notes and files/Embed files	0
 q19	Linking notes and files/Internal links	0
+q19	Obsidian Publish/Headless Publish	0
+q19	Obsidian Web Clipper/Filters	0
 q19	Plugins/Backlinks	0
 q19	Plugins/Bookmarks	0
 q19	Plugins/Core plugins	0
 q19	Plugins/File explorer	0
+q19	Plugins/Outline	0
 q19	Plugins/Search	0
 q19	Plugins/Tags view	0
 q19	User interface/Settings	0
 q19	User interface/Sidebar	0
 q20	Bases/Bases syntax	0
+q20	Bases/Formulas	0
+q20	Bases/Layouts/Map view	0
 q20	Editing and formatting/Basic formatting syntax	0
 q20	Extending Obsidian/Obsidian URI	2
 q20	Getting started/Glossary	0
 q20	Getting started/Import notes	0
 q20	Getting started/Link notes	0
 q20	Getting started/Sync your notes across devices	0
+q20	Import notes/Import from Evernote	0
+q20	Import notes/Import from Microsoft OneNote	0
+q20	Linking notes and files/Aliases	0
 q20	Linking notes and files/Embed files	0
 q20	Linking notes and files/Internal links	0
 q20	Linking notes and files/PDFs	0
+q20	Obsidian Publish/Permalinks	0
+q20	Obsidian Web Clipper/Interpreter	0
 q20	Obsidian/Obsidian for iOS and iPadOS	0
 q20	Plugins/Backlinks	0
 q20	Plugins/Bookmarks	0
 q20	Plugins/Core plugins	0
 q20	Plugins/File explorer	0
 q20	Plugins/Outgoing links	0
+q20	Plugins/Quick switcher	0
 q20	User interface/Drag and drop	0
 q20	User interface/More options menu	0
 q20	User interface/Settings	0
@@ -402,12 +542,17 @@ q21	Bases/Layouts/Table view	0
 q21	Bases/Views	1
 q21	Editing and formatting/Basic formatting syntax	0
 q21	Editing and formatting/Properties	0
+q21	Extending Obsidian/Obsidian CLI	0
+q21	Getting started/Glossary	0
 q21	Getting started/Link notes	0
 q21	Import notes/Import CSV files	0
 q21	Import notes/Import from Airtable	0
+q21	Import notes/Import from Evernote	0
+q21	Import notes/Import from Microsoft OneNote	0
 q21	Import notes/Import from Notion	0
 q21	Import notes/Importer	0
 q21	Linking notes and files/Embed files	0
+q21	Linking notes and files/Internal links	0
 q21	Obsidian Publish/Introduction to Obsidian Publish	0
 q21	Obsidian Publish/Permalinks	0
 q21	Obsidian Sync/Introduction to Obsidian Sync	0
@@ -417,15 +562,25 @@ q21	Plugins/Backlinks	0
 q21	Plugins/Canvas	0
 q21	Plugins/Core plugins	0
 q21	Plugins/Daily notes	0
+q21	Plugins/Footnotes view	0
 q21	Plugins/Note composer	0
 q21	Plugins/Search	0
+q21	Plugins/Word count	0
 q21	User interface/Settings	0
+q22	Bases/Bases syntax	0
 q22	Bases/Formulas	0
 q22	Bases/Layouts/Table view	0
+q22	Bases/Views	0
 q22	Contributing to Obsidian/Style guide	0
+q22	Editing and formatting/Basic formatting syntax	0
 q22	Editing and formatting/Editing shortcuts	0
+q22	Editing and formatting/Tags	0
 q22	Extending Obsidian/Obsidian CLI	0
+q22	Getting started/Glossary	0
 q22	Import notes/Import HTML files	0
+q22	Import notes/Import from Evernote	0
+q22	Import notes/Import from Microsoft OneNote	0
+q22	Licenses and payment/Sales tax	0
 q22	Linking notes and files/Embed files	0
 q22	Linking notes and files/Internal links	0
 q22	Obsidian Sync/Introduction to Obsidian Sync	0
@@ -434,18 +589,26 @@ q22	Obsidian Web Clipper/Filters	0
 q22	Obsidian Web Clipper/Variables	0
 q22	Obsidian/About Obsidian	0
 q22	Plugins/Core plugins	0
+q22	Plugins/Footnotes view	0
 q22	Plugins/Search	0
 q22	Plugins/Word count	2
 q22	Teams/Commercial license	0
+q22	User interface/More options menu	0
 q22	User interface/Settings	0
 q22	User interface/Status bar	1
+q22	User interface/Workspace	0
 q23	Bases/Layouts/Map view	0
+q23	Contributing to Obsidian/Style guide	0
+q23	Editing and formatting/Basic formatting syntax	0
 q23	Editing and formatting/HTML content	0
 q23	Editing and formatting/Properties	0
 q23	Editing and formatting/Views and editing mode	0
 q23	Extending Obsidian/CSS snippets	1
 q23	Extending Obsidian/Community plugins	0
+q23	Extending Obsidian/Obsidian CLI	0
 q23	Import notes/Import from Samsung Notes	0
+q23	Linking notes and files/Embed files	0
+q23	Linking notes and files/Internal links	0
 q23	Linking notes and files/PDFs	0
 q23	Obsidian Publish/Custom domains	0
 q23	Obsidian Publish/Customize your site	0
@@ -457,6 +620,7 @@ q23	Obsidian Sync/Plans and storage limits	0
 q23	Obsidian Sync/Set up Obsidian Sync	0
 q23	Obsidian Sync/Status icon and messages	0
 q23	Obsidian Sync/Version history	0
+q23	Obsidian Web Clipper/Filters	0
 q23	Obsidian Web Clipper/Reader	0
 q23	User interface/Appearance	2
 q23	User interface/Hotkeys	0
@@ -464,31 +628,51 @@ q23	User interface/Settings	1
 q24	Bases/Bases syntax	0
 q24	Bases/Formulas	0
 q24	Bases/Functions	0
+q24	Editing and formatting/Basic formatting syntax	0
 q24	Editing and formatting/Folding	0
 q24	Editing and formatting/Multiple cursors	0
 q24	Extending Obsidian/Community plugins	0
+q24	Extending Obsidian/Obsidian CLI	0
 q24	Extending Obsidian/Plugin security	0
+q24	Getting started/Create your first note	0
+q24	Import notes/Import from Evernote	0
+q24	Import notes/Import from Microsoft OneNote	0
+q24	Import notes/Importer templates	0
 q24	Linking notes and files/Aliases	0
+q24	Linking notes and files/Embed files	0
+q24	Linking notes and files/PDFs	0
+q24	Obsidian Publish/Permalinks	0
 q24	Obsidian Sync/Set up Obsidian Sync	0
 q24	Obsidian Web Clipper/Clip web pages	0
+q24	Obsidian Web Clipper/Highlighter	0
 q24	Obsidian Web Clipper/Reader	0
 q24	Obsidian Web Clipper/Templates	0
+q24	Obsidian/Credits	0
+q24	Plugins/Canvas	0
 q24	Plugins/Core plugins	0
 q24	Plugins/Daily notes	0
+q24	Plugins/Note composer	0
 q24	Plugins/Search	0
 q24	Plugins/Slides	2
+q24	User interface/More options menu	0
 q24	User interface/Ribbon	0
 q24	User interface/Settings	0
 q24	User interface/Status bar	0
 q25	Contributing to Obsidian/Style guide	0
 q25	Contributing to Obsidian/Translations	0
 q25	Extending Obsidian/Community directory	0
+q25	Extending Obsidian/Community plugins	0
+q25	Getting started/Create your first note	1
 q25	Getting started/Import notes	1
+q25	Getting started/Link notes	1
 q25	Getting started/Sync your notes across devices	1
 q25	Help and support	1
 q25	Home	2
 q25	Import notes/Import from Apple Journal	0
 q25	Import notes/Importer	0
+q25	Import notes/Importer templates	0
+q25	Linking notes and files/Internal links	0
+q25	Obsidian Publish/Manage sites	0
 q25	Obsidian Publish/Permalinks	0
 q25	Obsidian Publish/Set up Obsidian Publish	0
 q25	Obsidian Sync/Security and privacy	0
@@ -496,10 +680,21 @@ q25	Obsidian Sync/Set up Obsidian Sync	0
 q25	Obsidian Sync/Sync regions	0
 q25	Obsidian Sync/Sync settings and selective syncing	0
 q25	Obsidian Sync/Troubleshoot Obsidian Sync	0
+q25	Obsidian Web Clipper/Interpreter	0
+q25	Obsidian/About Obsidian	0
+q25	Plugins/Core plugins	0
+q25	Plugins/Outline	0
 q25	Plugins/Search	0
 q25	Teams/Security considerations for teams	0
 q25	User interface/Settings	0
+q26	Bases/Bases syntax	0
+q26	Contributing to Obsidian/Style guide	0
 q26	Extending Obsidian/Obsidian Headless	0
+q26	Extending Obsidian/Skills	0
+q26	Getting started/Glossary	0
+q26	Import notes/Import from Apple Notes	0
+q26	Import notes/Import from Evernote	0
+q26	Import notes/Import from Microsoft OneNote	0
 q26	Obsidian Publish/Introduction to Obsidian Publish	0
 q26	Obsidian Publish/Security and privacy	1
 q26	Obsidian Sync/Collaborate on a shared vault	0
@@ -511,39 +706,64 @@ q26	Obsidian Sync/Security and privacy	2
 q26	Obsidian Sync/Set up Obsidian Sync	0
 q26	Obsidian Sync/Sync regions	1
 q26	Obsidian Sync/Upgrade Sync encryption	1
+q26	Obsidian Sync/Version history	0
 q26	Obsidian Web Clipper/Introduction to Obsidian Web Clipper	0
+q26	Obsidian/About Obsidian	0
 q26	Plugins/Core plugins	0
 q26	Teams/Obsidian for teams	0
+q26	Teams/Security considerations for teams	1
 q26	Teams/Syncing for teams	0
 q26	User interface/Settings	0
 q27	Bases/Introduction to Bases	0
 q27	Bases/Layouts/Kanban view	0
 q27	Bases/Views	0
+q27	Contributing to Obsidian/Developers	0
+q27	Extending Obsidian/Obsidian CLI	0
+q27	Extending Obsidian/Obsidian URI	0
+q27	Extending Obsidian/Skills	0
 q27	Getting started/Back up your Obsidian files	0
+q27	Getting started/Download and install Obsidian	1
 q27	Getting started/Import notes	0
+q27	Getting started/Mobile app	2
+q27	Getting started/Update Obsidian	0
+q27	Help and support	0
 q27	Import notes/Import from Samsung Notes	0
+q27	Obsidian Sync/Frequently asked questions	0
 q27	Obsidian Sync/Introduction to Obsidian Sync	1
 q27	Obsidian Sync/Local and remote vaults	0
+q27	Obsidian Sync/Security and privacy	0
 q27	Obsidian Sync/Set up Obsidian Sync	1
+q27	Obsidian Sync/Switch to Obsidian Sync	0
 q27	Obsidian Sync/Sync regions	0
 q27	Obsidian Sync/Sync settings and selective syncing	0
 q27	Obsidian Sync/Troubleshoot Obsidian Sync	0
+q27	Obsidian/About Obsidian	0
+q27	Obsidian/Obsidian for Android	2
+q27	Obsidian/Obsidian for iOS and iPadOS	2
 q27	Plugins/Canvas	0
 q27	Plugins/Core plugins	0
 q27	Teams/Commercial license	0
+q27	Teams/Security considerations for teams	0
 q27	User interface/Settings	0
 q28	Editing and formatting/Callouts	0
 q28	Extending Obsidian/CSS snippets	2
 q28	Extending Obsidian/Community plugins	0
+q28	Extending Obsidian/Obsidian CLI	0
+q28	Extending Obsidian/Obsidian URI	0
 q28	Extending Obsidian/Themes	2
+q28	Getting started/Glossary	0
 q28	Getting started/Mobile app	0
 q28	Home	0
 q28	Linking notes and files/Aliases	0
 q28	Linking notes and files/Internal links	0
 q28	Linking notes and files/PDFs	0
+q28	Obsidian Publish/Custom domains	0
 q28	Obsidian Publish/Customize your site	1
 q28	Obsidian Publish/Introduction to Obsidian Publish	0
+q28	Obsidian Publish/SEO	0
+q28	Obsidian Publish/Set up Obsidian Publish	0
 q28	Obsidian Publish/Troubleshoot Obsidian Publish	0
+q28	Obsidian/About Obsidian	0
 q28	Plugins/Core plugins	0
 q28	Teams/Deploy Obsidian across your team	0
 q28	User interface/Appearance	2
@@ -553,14 +773,22 @@ q29	Bases/Introduction to Bases	1
 q29	Bases/Layouts/Kanban view	1
 q29	Bases/Views	1
 q29	Contributing to Obsidian/Style guide	0
+q29	Editing and formatting/Advanced formatting syntax	0
+q29	Editing and formatting/Find and replace	0
 q29	Editing and formatting/Properties	2
+q29	Editing and formatting/Tags	1
+q29	Extending Obsidian/Obsidian CLI	0
 q29	Files and folders/How Obsidian stores data	0
+q29	Files and folders/Manage notes	0
 q29	Import notes/Import from Apple Journal	0
+q29	Import notes/Import from Evernote	0
+q29	Import notes/Import from Microsoft OneNote	0
 q29	Licenses and payment/Education and non-profit discount	0
 q29	Licenses and payment/Introduction to licenses and payment	0
 q29	Obsidian Publish/Introduction to Obsidian Publish	0
 q29	Obsidian Publish/SEO	0
 q29	Obsidian Web Clipper/Clip web pages	0
+q29	Obsidian Web Clipper/Filters	0
 q29	Obsidian Web Clipper/Templates	0
 q29	Plugins/Core plugins	0
 q29	Teams/Commercial license	0
@@ -573,11 +801,14 @@ q30	Import notes/Import from Apple Journal	1
 q30	Import notes/Import from Apple Notes	1
 q30	Import notes/Import from Bear	1
 q30	Import notes/Import from Craft	1
+q30	Import notes/Import from Evernote	1
+q30	Import notes/Import from Google Keep	1
 q30	Import notes/Import from Logseq	1
 q30	Import notes/Import from Microsoft OneNote	1
 q30	Import notes/Import from Notion	1
 q30	Import notes/Import from Roam Research	1
 q30	Import notes/Import from Samsung Notes	1
+q30	Import notes/Import from Tomboy and Gnote	1
 q30	Import notes/Importer	2
 q30	Import notes/Importer templates	1
 q30	Obsidian Sync/Introduction to Obsidian Sync	0
@@ -586,9 +817,18 @@ q30	Plugins/Core plugins	0
 q30	User interface/Settings	0
 q31	Editing and formatting/Embed web pages	0
 q31	Extending Obsidian/Obsidian Headless	0
+q31	Getting started/Create your first note	0
+q31	Getting started/Import notes	0
+q31	Getting started/Sync your notes across devices	0
 q31	Import notes/Import HTML files	0
+q31	Import notes/Import from Evernote	0
+q31	Import notes/Import from Google Keep	0
+q31	Import notes/Import from Microsoft OneNote	0
+q31	Import notes/Importer	0
 q31	Import notes/Importer templates	0
+q31	Linking notes and files/Internal links	0
 q31	Obsidian Publish/Introduction to Obsidian Publish	2
+q31	Obsidian Publish/Permalinks	0
 q31	Obsidian Publish/SEO	0
 q31	Obsidian Publish/Set up Obsidian Publish	2
 q31	Obsidian Publish/Social media link previews	1
@@ -597,16 +837,21 @@ q31	Obsidian Sync/Introduction to Obsidian Sync	0
 q31	Obsidian Web Clipper/Introduction to Obsidian Web Clipper	0
 q31	Obsidian Web Clipper/Troubleshoot Web Clipper	0
 q31	Obsidian Web Clipper/Variables	0
+q31	Obsidian/About Obsidian	0
 q31	Obsidian/Obsidian for iOS and iPadOS	0
 q31	Obsidian/Official website	0
 q31	Plugins/Backlinks	0
 q31	Plugins/Core plugins	0
 q31	Teams/Publishing for teams	1
 q31	Teams/Syncing for teams	0
+q31	User interface/More options menu	0
 q32	Contributing to Obsidian/Financial contributions	0
+q32	Extending Obsidian/Obsidian CLI	0
 q32	Files and folders/Manage vaults	0
 q32	Getting started/Back up your Obsidian files	0
 q32	Getting started/Sync your notes across devices	1
+q32	Home	0
+q32	Obsidian Publish/Collaborate on a Publish site	0
 q32	Obsidian Sync/Collaborate on a shared vault	0
 q32	Obsidian Sync/Frequently asked questions	1
 q32	Obsidian Sync/Headless Sync	0
@@ -614,6 +859,7 @@ q32	Obsidian Sync/Introduction to Obsidian Sync	1
 q32	Obsidian Sync/Local and remote vaults	0
 q32	Obsidian Sync/Security and privacy	0
 q32	Obsidian Sync/Set up Obsidian Sync	0
+q32	Obsidian Sync/Status icon and messages	1
 q32	Obsidian Sync/Switch to Obsidian Sync	1
 q32	Obsidian Sync/Sync regions	0
 q32	Obsidian Sync/Sync settings and selective syncing	1
@@ -622,12 +868,17 @@ q32	Obsidian Sync/Version history	0
 q32	Plugins/Core plugins	0
 q32	Plugins/File recovery	0
 q32	Teams/Commercial license	0
+q32	Teams/Security considerations for teams	0
 q32	Teams/Syncing for teams	0
+q32	User interface/Ribbon	0
 q32	User interface/Settings	0
+q32	User interface/Status bar	0
 q33	Bases/Formulas	0
 q33	Editing and formatting/Basic formatting syntax	0
 q33	Editing and formatting/Properties	0
+q33	Getting started/Create your first note	0
 q33	Getting started/Link notes	2
+q33	Import notes/Import from Evernote	0
 q33	Import notes/Import from Microsoft OneNote	0
 q33	Linking notes and files/Aliases	1
 q33	Linking notes and files/Embed files	1
@@ -640,36 +891,51 @@ q33	Plugins/Backlinks	1
 q33	Plugins/Canvas	1
 q33	Plugins/Core plugins	0
 q33	Plugins/File explorer	0
+q33	Plugins/Note composer	0
 q33	Plugins/Outgoing links	1
 q33	User interface/More options menu	0
 q33	User interface/Settings	0
 q33	User interface/Tabs	0
+q34	Contributing to Obsidian/Style guide	0
 q34	Editing and formatting/Attachments	2
 q34	Editing and formatting/Basic formatting syntax	1
 q34	Editing and formatting/Properties	0
 q34	Files and folders/Accepted file formats	1
+q34	Getting started/Import notes	0
 q34	Import notes/Import from Apple Notes	0
 q34	Import notes/Import from Samsung Notes	0
 q34	Linking notes and files/Embed files	2
 q34	Linking notes and files/PDFs	2
 q34	Obsidian Publish/Media files	0
 q34	Obsidian Publish/Publish limitations	0
+q34	Obsidian Publish/Publish your content	0
 q34	Obsidian Sync/Frequently asked questions	0
+q34	Obsidian Web Clipper/Highlighter	0
 q34	Plugins/Canvas	0
 q34	Plugins/Core plugins	0
 q34	User interface/More options menu	0
 q34	User interface/Settings	0
+q35	Contributing to Obsidian/Developers	1
+q35	Contributing to Obsidian/Translations	0
 q35	Editing and formatting/Properties	0
 q35	Extending Obsidian/CSS snippets	1
+q35	Extending Obsidian/Obsidian CLI	0
 q35	Extending Obsidian/Obsidian Headless	0
+q35	Extending Obsidian/Obsidian URI	0
+q35	Extending Obsidian/Skills	0
 q35	Files and folders/Manage vaults	0
 q35	Getting started/Download and install Obsidian	0
+q35	Getting started/Import notes	0
+q35	Getting started/Sandbox vault	0
 q35	Getting started/Update Obsidian	0
 q35	Help and support	0
 q35	Home	0
+q35	Import notes/Import from Craft	0
 q35	Import notes/Importer	0
+q35	Import notes/Importer templates	0
 q35	Licenses and payment/Obsidian Credit	0
 q35	Obsidian Publish/Introduction to Obsidian Publish	1
+q35	Obsidian Publish/Troubleshoot Obsidian Publish	0
 q35	Obsidian Sync/Collaborate on a shared vault	0
 q35	Obsidian Sync/Frequently asked questions	0
 q35	Obsidian Sync/Headless Sync	0
@@ -690,51 +956,80 @@ q35	Obsidian Web Clipper/Logic	0
 q35	Obsidian Web Clipper/Templates	0
 q35	Obsidian Web Clipper/Troubleshoot Web Clipper	0
 q35	Obsidian Web Clipper/Variables	0
+q35	Obsidian/About Obsidian	0
+q35	Obsidian/Credits	0
 q35	Obsidian/Early access versions	0
+q35	Obsidian/Obsidian for iOS and iPadOS	0
 q35	Plugins/Canvas	0
 q35	Plugins/Core plugins	1
+q35	Teams/Deploy Obsidian across your team	0
+q35	Teams/Publishing for teams	0
 q35	User interface/Settings	0
 q36	Bases/Create a base	2
 q36	Bases/Introduction to Bases	2
+q36	Bases/Views	1
 q36	Extending Obsidian/CSS snippets	0
 q36	Files and folders/How Obsidian stores data	0
+q36	Files and folders/Manage notes	0
 q36	Getting started/Create your first note	0
+q36	Getting started/Glossary	0
+q36	Getting started/Import notes	0
 q36	Help and support	0
+q36	Import notes/Import from Craft	0
+q36	Import notes/Import from Evernote	0
 q36	Import notes/Import from Logseq	0
+q36	Import notes/Import from Microsoft OneNote	0
 q36	Import notes/Import from Notion	0
 q36	Linking notes and files/PDFs	0
 q36	Obsidian Publish/Troubleshoot Obsidian Publish	0
 q36	Obsidian Sync/Set up Obsidian Sync	0
 q36	Obsidian/2-factor authentication	0
+q36	Obsidian/About Obsidian	0
 q36	Plugins/Canvas	0
 q36	Plugins/Core plugins	0
 q36	Plugins/File explorer	0
+q36	Plugins/Note composer	0
+q36	Plugins/Unique note creator	0
 q36	User interface/Pop-out windows	0
 q36	User interface/Settings	0
 q36	User interface/Tabs	0
+q37	Contributing to Obsidian/Developers	0
 q37	Contributing to Obsidian/Financial contributions	0
 q37	Extending Obsidian/Community plugins	0
+q37	Extending Obsidian/Obsidian CLI	0
 q37	Extending Obsidian/Plugin security	0
+q37	Extending Obsidian/Skills	0
 q37	Getting started/Back up your Obsidian files	0
 q37	Help and support	0
 q37	Import notes/Importer	0
 q37	Licenses and payment/Education and non-profit discount	0
 q37	Linking notes and files/Internal links	0
 q37	Obsidian Sync/Collaborate on a shared vault	1
+q37	Obsidian Sync/Frequently asked questions	0
 q37	Obsidian Sync/Introduction to Obsidian Sync	0
 q37	Obsidian Sync/Security and privacy	0
+q37	Obsidian/About Obsidian	0
 q37	Obsidian/Community code of conduct	0
+q37	Obsidian/Credits	0
 q37	Plugins/Core plugins	0
 q37	Teams/Deploy Obsidian across your team	1
 q37	Teams/Obsidian for teams	2
 q37	Teams/Publishing for teams	1
+q37	Teams/Security considerations for teams	1
 q37	Teams/Syncing for teams	1
 q37	User interface/Hotkeys	0
 q37	User interface/Settings	0
+q38	Editing and formatting/Basic formatting syntax	0
+q38	Extending Obsidian/Obsidian CLI	0
+q38	Files and folders/How Obsidian stores data	0
+q38	Files and folders/Manage vaults	0
 q38	Files and folders/Symbolic links and junctions	0
 q38	Getting started/Back up your Obsidian files	2
+q38	Getting started/Create a vault	0
+q38	Getting started/Sync your notes across devices	0
 q38	Import notes/Import from Logseq	0
 q38	Obsidian Publish/Introduction to Obsidian Publish	0
+q38	Obsidian Sync/Frequently asked questions	0
 q38	Obsidian Sync/Headless Sync	0
 q38	Obsidian Sync/Introduction to Obsidian Sync	0
 q38	Obsidian Sync/Local and remote vaults	0
@@ -752,15 +1047,22 @@ q38	Plugins/File recovery	1
 q38	Plugins/Format converter	0
 q38	User interface/Settings	0
 q39	Bases/Views	0
+q39	Editing and formatting/Basic formatting syntax	0
 q39	Editing and formatting/Properties	0
+q39	Editing and formatting/Tags	0
 q39	Extending Obsidian/Obsidian CLI	0
 q39	Extending Obsidian/Obsidian URI	0
 q39	Import notes/Import from Airtable	0
+q39	Import notes/Import from Evernote	0
+q39	Import notes/Import from Microsoft OneNote	0
 q39	Import notes/Import from Notion	0
 q39	Import notes/Importer	0
 q39	Import notes/Importer templates	0
+q39	Linking notes and files/Internal links	0
+q39	Obsidian Web Clipper/Filters	0
 q39	Obsidian Web Clipper/Introduction to Obsidian Web Clipper	0
 q39	Obsidian Web Clipper/Templates	1
+q39	Obsidian Web Clipper/Variables	0
 q39	Obsidian/Obsidian for iOS and iPadOS	0
 q39	Plugins/Command palette	0
 q39	Plugins/Core plugins	0
@@ -772,6 +1074,7 @@ q39	User interface/Hotkeys	0
 q39	User interface/Settings	0
 q40	Bases/Introduction to Bases	0
 q40	Bases/Views	0
+q40	Contributing to Obsidian/Style guide	0
 q40	Editing and formatting/Advanced formatting syntax	2
 q40	Editing and formatting/Basic formatting syntax	2
 q40	Editing and formatting/HTML content	0
@@ -781,6 +1084,7 @@ q40	Editing and formatting/Views and editing mode	0
 q40	Extending Obsidian/Skills	0
 q40	Files and folders/Accepted file formats	0
 q40	Getting started/Create your first note	0
+q40	Getting started/Glossary	0
 q40	Getting started/Import notes	0
 q40	Import notes/Import CSV files	0
 q40	Import notes/Import Markdown files	0
@@ -793,3 +1097,1248 @@ q40	Obsidian/Obsidian for iOS and iPadOS	0
 q40	Plugins/Core plugins	0
 q40	User interface/More options menu	0
 q40	User interface/Settings	0
+q41	Bases/Bases syntax	1
+q41	Bases/Create a base	0
+q41	Bases/Formulas	2
+q41	Bases/Functions	1
+q41	Bases/Introduction to Bases	0
+q41	Bases/Layouts/Kanban view	0
+q41	Bases/Layouts/List view	0
+q41	Bases/Layouts/Table view	0
+q41	Bases/Views	0
+q41	Contributing to Obsidian/Style guide	0
+q41	Editing and formatting/Advanced formatting syntax	0
+q41	Extending Obsidian/Community directory	0
+q41	Import notes/Import CSV files	0
+q41	Import notes/Import from Airtable	0
+q41	Licenses and payment/Catalyst license	0
+q41	Licenses and payment/Education and non-profit discount	0
+q41	Obsidian Sync/Plans and storage limits	0
+q41	Obsidian Web Clipper/Filters	0
+q41	Plugins/Canvas	0
+q42	Bases/Bases syntax	0
+q42	Bases/Formulas	0
+q42	Bases/Introduction to Bases	0
+q42	Bases/Layouts/Map view	2
+q42	Bases/Views	0
+q42	Extending Obsidian/Obsidian CLI	0
+q42	Import notes/Import from Airtable	0
+q42	Import notes/Import from Apple Notes	0
+q42	Import notes/Import from Evernote	0
+q42	Import notes/Import from Microsoft OneNote	0
+q42	Obsidian Web Clipper/Clip web pages	0
+q42	Plugins/Canvas	0
+q42	Plugins/Command palette	0
+q42	Plugins/Core plugins	0
+q42	Plugins/Graph view	0
+q42	User interface/More options menu	0
+q42	User interface/Sidebar	0
+q42	User interface/Tabs	0
+q43	Bases/Bases syntax	0
+q43	Bases/Introduction to Bases	0
+q43	Bases/Layouts/Cards view	2
+q43	Bases/Layouts/Kanban view	0
+q43	Bases/Layouts/Table view	0
+q43	Bases/Views	0
+q43	Contributing to Obsidian/Style guide	0
+q43	Editing and formatting/Basic formatting syntax	0
+q43	Editing and formatting/Properties	0
+q43	Getting started/Glossary	0
+q43	Import notes/Import from Airtable	0
+q43	Import notes/Import from Microsoft OneNote	0
+q43	Linking notes and files/Embed files	0
+q43	Plugins/Backlinks	0
+q43	Plugins/Canvas	0
+q43	Plugins/Footnotes view	0
+q43	Plugins/Graph view	0
+q43	Teams/Publishing for teams	0
+q43	User interface/More options menu	0
+q43	User interface/Settings	0
+q44	Bases/Bases syntax	1
+q44	Bases/Create a base	2
+q44	Bases/Introduction to Bases	1
+q44	Bases/Views	0
+q44	Editing and formatting/Advanced formatting syntax	0
+q44	Editing and formatting/Basic formatting syntax	0
+q44	Editing and formatting/Editing shortcuts	0
+q44	Extending Obsidian/Obsidian CLI	0
+q44	Files and folders/Accepted file formats	0
+q44	Files and folders/Manage notes	0
+q44	Getting started/Create your first note	0
+q44	Import notes/Import from Evernote	0
+q44	Import notes/Import from Microsoft OneNote	0
+q44	Import notes/Importer templates	0
+q44	Linking notes and files/Aliases	0
+q44	Linking notes and files/Embed files	1
+q44	Obsidian Web Clipper/Highlighter	0
+q44	Plugins/Canvas	0
+q44	Plugins/Core plugins	0
+q44	Plugins/File explorer	0
+q44	Plugins/Note composer	0
+q44	Plugins/Templates	0
+q44	User interface/Drag and drop	0
+q44	User interface/Hotkeys	0
+q44	User interface/More options menu	0
+q44	User interface/Settings	0
+q44	User interface/Tabs	0
+q45	Bases/Functions	0
+q45	Contributing to Obsidian/Style guide	0
+q45	Editing and formatting/Basic formatting syntax	0
+q45	Editing and formatting/Callouts	0
+q45	Editing and formatting/Properties	0
+q45	Editing and formatting/Tags	2
+q45	Linking notes and files/Internal links	0
+q45	Obsidian Web Clipper/Filters	0
+q45	Obsidian Web Clipper/Templates	0
+q45	Obsidian Web Clipper/Variables	0
+q45	Plugins/Core plugins	0
+q45	Plugins/Search	0
+q45	Plugins/Slash commands	0
+q45	Plugins/Tags view	1
+q46	Contributing to Obsidian/Style guide	0
+q46	Editing and formatting/Basic formatting syntax	0
+q46	Editing and formatting/Editing shortcuts	0
+q46	Editing and formatting/Find and replace	2
+q46	Editing and formatting/Properties	0
+q46	Files and folders/Manage notes	0
+q46	Getting started/Glossary	0
+q46	Getting started/Mobile app	0
+q46	Import notes/Import from Evernote	0
+q46	Import notes/Import from Microsoft OneNote	0
+q46	Import notes/Importer templates	0
+q46	Obsidian Publish/Permalinks	0
+q46	Obsidian Web Clipper/Filters	0
+q46	Obsidian Web Clipper/Highlighter	0
+q46	Obsidian/2-factor authentication	0
+q46	Obsidian/About Obsidian	0
+q46	Plugins/Core plugins	0
+q46	Plugins/File explorer	0
+q46	Plugins/Search	0
+q46	Plugins/Word count	0
+q46	User interface/More options menu	0
+q46	User interface/Status bar	0
+q47	Bases/Bases syntax	0
+q47	Bases/Create a base	0
+q47	Bases/Introduction to Bases	0
+q47	Editing and formatting/Attachments	0
+q47	Editing and formatting/Basic formatting syntax	0
+q47	Editing and formatting/Embed web pages	2
+q47	Files and folders/Accepted file formats	0
+q47	Getting started/Glossary	0
+q47	Import notes/Import from Evernote	0
+q47	Import notes/Import from Microsoft OneNote	0
+q47	Licenses and payment/Catalyst license	0
+q47	Linking notes and files/Embed files	1
+q47	Linking notes and files/PDFs	0
+q47	Obsidian Publish/Media files	0
+q47	Obsidian Publish/Publish limitations	0
+q47	Obsidian Sync/Status icon and messages	0
+q47	Obsidian/Early access versions	0
+q47	Plugins/Backlinks	0
+q47	Plugins/Canvas	0
+q47	Plugins/Core plugins	0
+q47	Plugins/Search	0
+q48	Bases/Introduction to Bases	0
+q48	Bases/Views	0
+q48	Contributing to Obsidian/Style guide	0
+q48	Editing and formatting/Advanced formatting syntax	0
+q48	Editing and formatting/Basic formatting syntax	0
+q48	Editing and formatting/Properties	0
+q48	Editing and formatting/Views and editing mode	2
+q48	Extending Obsidian/Obsidian CLI	0
+q48	Files and folders/Manage notes	0
+q48	Import notes/Import from Microsoft OneNote	0
+q48	Linking notes and files/Embed files	0
+q48	Linking notes and files/Internal links	0
+q48	Obsidian Publish/Customize your site	0
+q48	Obsidian Publish/Headless Publish	0
+q48	Obsidian Publish/Manage sites	0
+q48	Obsidian Web Clipper/Clip web pages	0
+q48	Obsidian Web Clipper/Highlighter	0
+q48	Obsidian Web Clipper/Reader	0
+q48	Plugins/Core plugins	0
+q48	Plugins/Page preview	0
+q48	Plugins/Web viewer	0
+q48	User interface/More options menu	0
+q48	User interface/Settings	0
+q49	Bases/Bases syntax	0
+q49	Bases/Functions	0
+q49	Contributing to Obsidian/Style guide	0
+q49	Editing and formatting/Advanced formatting syntax	0
+q49	Editing and formatting/Basic formatting syntax	0
+q49	Editing and formatting/Embed web pages	1
+q49	Editing and formatting/HTML content	2
+q49	Editing and formatting/Obsidian Flavored Markdown	1
+q49	Editing and formatting/Properties	0
+q49	Editing and formatting/Tags	0
+q49	Getting started/Glossary	0
+q49	Getting started/Import notes	0
+q49	Import notes/Import HTML files	0
+q49	Import notes/Import from Evernote	0
+q49	Import notes/Import from Microsoft OneNote	0
+q49	Linking notes and files/Embed files	0
+q49	Linking notes and files/Internal links	0
+q49	Obsidian Web Clipper/Filters	0
+q49	Obsidian Web Clipper/Highlighter	0
+q49	Obsidian Web Clipper/Variables	0
+q49	Plugins/Backlinks	0
+q49	Plugins/Core plugins	0
+q50	Contributing to Obsidian/Style guide	0
+q50	Editing and formatting/Basic formatting syntax	0
+q50	Editing and formatting/Callouts	0
+q50	Editing and formatting/Properties	0
+q50	Extending Obsidian/CSS snippets	2
+q50	Extending Obsidian/Community plugins	0
+q50	Extending Obsidian/Obsidian CLI	0
+q50	Extending Obsidian/Themes	1
+q50	Getting started/Glossary	0
+q50	Getting started/Mobile app	0
+q50	Linking notes and files/Internal links	0
+q50	Linking notes and files/PDFs	0
+q50	Obsidian Publish/Customize your site	0
+q50	Obsidian/About Obsidian	0
+q50	User interface/Appearance	1
+q50	User interface/Settings	0
+q51	Editing and formatting/Folding	0
+q51	Editing and formatting/Views and editing mode	0
+q51	Extending Obsidian/Community plugins	1
+q51	Extending Obsidian/Obsidian CLI	0
+q51	Extending Obsidian/Plugin security	2
+q51	Files and folders/Manage vaults	0
+q51	Home	0
+q51	Obsidian Publish/Custom domains	0
+q51	Obsidian Publish/Manage sites	0
+q51	Obsidian Sync/Frequently asked questions	0
+q51	Obsidian Sync/Headless Sync	0
+q51	Obsidian Sync/Security and privacy	0
+q51	Obsidian Sync/Sync settings and selective syncing	0
+q51	Obsidian Sync/Version history	0
+q51	Obsidian Web Clipper/Reader	0
+q51	Obsidian Web Clipper/Troubleshoot Web Clipper	0
+q51	Obsidian/Credits	0
+q51	Plugins/File recovery	0
+q51	Plugins/Page preview	0
+q51	User interface/Ribbon	0
+q51	User interface/Settings	0
+q52	Contributing to Obsidian/Developers	0
+q52	Contributing to Obsidian/Style guide	0
+q52	Extending Obsidian/Obsidian CLI	2
+q52	Extending Obsidian/Obsidian Headless	1
+q52	Extending Obsidian/Obsidian URI	0
+q52	Extending Obsidian/Skills	0
+q52	Files and folders/Manage vaults	0
+q52	Getting started/Download and install Obsidian	0
+q52	Getting started/Glossary	0
+q52	Getting started/Import notes	0
+q52	Getting started/Sync your notes across devices	0
+q52	Help and support	0
+q52	Home	0
+q52	Import notes/Importer	0
+q52	Import notes/Importer templates	0
+q52	Linking notes and files/Internal links	0
+q52	Obsidian Publish/Introduction to Obsidian Publish	0
+q52	Obsidian Sync/Frequently asked questions	0
+q52	Obsidian Sync/Introduction to Obsidian Sync	0
+q52	Obsidian Web Clipper/Interpreter	0
+q52	Obsidian Web Clipper/Troubleshoot Web Clipper	0
+q52	Obsidian/About Obsidian	0
+q52	Obsidian/Credits	0
+q52	Obsidian/Obsidian for iOS and iPadOS	0
+q52	Teams/Commercial license	0
+q53	Extending Obsidian/Obsidian CLI	0
+q53	Files and folders/Configuration folder	0
+q53	Files and folders/How Obsidian stores data	0
+q53	Files and folders/Manage notes	0
+q53	Files and folders/Manage vaults	0
+q53	Files and folders/Symbolic links and junctions	2
+q53	Getting started/Back up your Obsidian files	0
+q53	Getting started/Create a vault	0
+q53	Getting started/Glossary	0
+q53	Getting started/Sync your notes across devices	0
+q53	Import notes/Import from Logseq	0
+q53	Linking notes and files/Internal links	0
+q53	Obsidian Publish/Headless Publish	0
+q53	Obsidian Sync/Frequently asked questions	0
+q53	Obsidian Sync/Headless Sync	0
+q53	Obsidian Sync/Local and remote vaults	0
+q53	Obsidian Sync/Switch to Obsidian Sync	0
+q53	Obsidian Sync/Sync settings and selective syncing	0
+q53	Obsidian Sync/Version history	0
+q53	Plugins/File explorer	0
+q53	Plugins/File recovery	0
+q53	User interface/Drag and drop	0
+q53	User interface/Settings	0
+q54	Bases/Bases syntax	0
+q54	Bases/Functions	0
+q54	Bases/Introduction to Bases	0
+q54	Bases/Layouts/Map view	0
+q54	Contributing to Obsidian/Developers	0
+q54	Contributing to Obsidian/Style guide	0
+q54	Editing and formatting/Properties	0
+q54	Extending Obsidian/Obsidian CLI	0
+q54	Extending Obsidian/Obsidian URI	0
+q54	Files and folders/Accepted file formats	2
+q54	Files and folders/How Obsidian stores data	1
+q54	Files and folders/Symbolic links and junctions	0
+q54	Getting started/Import notes	0
+q54	Help and support	0
+q54	Import notes/Import Markdown files	0
+q54	Import notes/Import from Airtable	0
+q54	Import notes/Import from Bear	0
+q54	Linking notes and files/Internal links	0
+q54	Linking notes and files/PDFs	0
+q54	Obsidian Publish/Manage sites	0
+q54	Obsidian Publish/Media files	0
+q54	Obsidian Sync/Frequently asked questions	0
+q54	Obsidian Sync/Local and remote vaults	0
+q54	Obsidian Sync/Sync settings and selective syncing	0
+q54	Obsidian Sync/Troubleshoot Obsidian Sync	0
+q54	Obsidian Sync/Version history	0
+q54	Obsidian/Credits	0
+q54	Plugins/File explorer	0
+q54	Plugins/File recovery	0
+q54	Plugins/Search	0
+q54	Teams/Publishing for teams	0
+q55	Bases/Layouts/Map view	0
+q55	Extending Obsidian/Community directory	0
+q55	Extending Obsidian/Community plugins	0
+q55	Extending Obsidian/Obsidian CLI	0
+q55	Extending Obsidian/Themes	0
+q55	Getting started/Update Obsidian	2
+q55	Import notes/Importer	0
+q55	Licenses and payment/Catalyst license	0
+q55	Obsidian Sync/Sync settings and selective syncing	0
+q55	Obsidian Sync/Troubleshoot Obsidian Sync	0
+q55	Obsidian Sync/Upgrade Sync encryption	0
+q55	Obsidian Sync/Version history	0
+q55	Obsidian/Early access versions	0
+q55	Obsidian/Official website	1
+q55	Teams/Deploy Obsidian across your team	0
+q55	Teams/Security considerations for teams	0
+q55	User interface/Settings	0
+q56	Editing and formatting/Attachments	0
+q56	Getting started/Import notes	1
+q56	Import notes/Import CSV files	0
+q56	Import notes/Import HTML files	0
+q56	Import notes/Import Markdown files	0
+q56	Import notes/Import Textbundle files	0
+q56	Import notes/Import from Apple Notes	0
+q56	Import notes/Import from Bear	0
+q56	Import notes/Import from Evernote	2
+q56	Import notes/Import from Google Keep	0
+q56	Import notes/Import from Microsoft OneNote	0
+q56	Import notes/Import from Notion	0
+q56	Import notes/Import from Roam Research	0
+q56	Import notes/Import from Samsung Notes	0
+q56	Import notes/Import from Tomboy and Gnote	0
+q56	Import notes/Importer	1
+q56	Import notes/Importer templates	0
+q56	Obsidian Publish/Permalinks	0
+q56	Obsidian Sync/Introduction to Obsidian Sync	0
+q56	Obsidian Web Clipper/Templates	0
+q56	Plugins/Core plugins	0
+q57	Editing and formatting/Properties	0
+q57	Getting started/Back up your Obsidian files	0
+q57	Getting started/Import notes	1
+q57	Import notes/Import Textbundle files	0
+q57	Import notes/Import from Apple Journal	0
+q57	Import notes/Import from Apple Notes	2
+q57	Import notes/Import from Bear	0
+q57	Import notes/Import from Craft	0
+q57	Import notes/Import from Evernote	0
+q57	Import notes/Import from Logseq	0
+q57	Import notes/Import from Microsoft OneNote	0
+q57	Import notes/Import from Roam Research	0
+q57	Import notes/Import from Samsung Notes	0
+q57	Import notes/Import from Tomboy and Gnote	0
+q57	Import notes/Importer	1
+q57	Import notes/Importer templates	0
+q57	Obsidian Sync/Introduction to Obsidian Sync	0
+q57	Obsidian Sync/Switch to Obsidian Sync	0
+q57	Obsidian Sync/Sync regions	0
+q57	Obsidian Sync/Upgrade Sync encryption	0
+q57	Plugins/Format converter	0
+q57	Plugins/Note composer	0
+q58	Extending Obsidian/Community directory	0
+q58	Extending Obsidian/Obsidian CLI	0
+q58	Extending Obsidian/Obsidian Headless	0
+q58	Files and folders/Configuration folder	0
+q58	Getting started/Update Obsidian	0
+q58	Help and support	0
+q58	Home	0
+q58	Licenses and payment/Catalyst license	2
+q58	Obsidian Publish/Headless Publish	0
+q58	Obsidian Sync/Collaborate on a shared vault	0
+q58	Obsidian Sync/Headless Sync	0
+q58	Obsidian Sync/Plans and storage limits	0
+q58	Obsidian Sync/Security and privacy	0
+q58	Obsidian Sync/Upgrade Sync encryption	0
+q58	Obsidian Sync/Version history	0
+q58	Obsidian Web Clipper/Troubleshoot Web Clipper	0
+q58	Obsidian/Community code of conduct	0
+q58	Obsidian/Credits	0
+q58	Obsidian/Early access versions	2
+q58	Obsidian/Official website	0
+q58	Plugins/Command palette	0
+q58	Teams/Security considerations for teams	0
+q58	User interface/Ribbon	0
+q58	User interface/Settings	0
+q59	Bases/Formulas	0
+q59	Bases/Functions	0
+q59	Bases/Layouts/Cards view	0
+q59	Bases/Views	0
+q59	Contributing to Obsidian/Financial contributions	0
+q59	Extending Obsidian/Community directory	0
+q59	Getting started/Back up your Obsidian files	0
+q59	Import notes/Import from Google Keep	0
+q59	Licenses and payment/Catalyst license	0
+q59	Licenses and payment/Education and non-profit discount	0
+q59	Licenses and payment/Introduction to licenses and payment	0
+q59	Licenses and payment/Obsidian Credit	0
+q59	Licenses and payment/Refund policy	0
+q59	Licenses and payment/Sales tax	2
+q59	Obsidian Sync/Plans and storage limits	0
+q59	Obsidian Sync/Set up Obsidian Sync	0
+q59	Obsidian/Official website	0
+q59	Teams/Commercial license	0
+q59	Teams/Obsidian for teams	0
+q59	Teams/Publishing for teams	0
+q59	Teams/Security considerations for teams	0
+q59	Teams/Syncing for teams	0
+q59	User interface/Settings	0
+q60	Bases/Formulas	0
+q60	Editing and formatting/Basic formatting syntax	0
+q60	Editing and formatting/HTML content	0
+q60	Getting started/Create your first note	0
+q60	Getting started/Glossary	0
+q60	Getting started/Link notes	0
+q60	Getting started/Mobile app	0
+q60	Import notes/Import from Microsoft OneNote	0
+q60	Import notes/Importer templates	0
+q60	Linking notes and files/Embed files	2
+q60	Linking notes and files/Internal links	0
+q60	Linking notes and files/PDFs	0
+q60	Plugins/Canvas	0
+q60	Plugins/Core plugins	0
+q60	Plugins/File explorer	0
+q60	Plugins/Note composer	0
+q60	Plugins/Outgoing links	0
+q60	Plugins/Search	0
+q60	User interface/More options menu	0
+q61	Bases/Views	0
+q61	Files and folders/Accepted file formats	0
+q61	Import notes/Import from Apple Journal	0
+q61	Import notes/Import from Apple Notes	0
+q61	Import notes/Import from Craft	0
+q61	Import notes/Import from Evernote	0
+q61	Import notes/Import from Google Keep	0
+q61	Import notes/Import from Microsoft OneNote	0
+q61	Import notes/Import from Roam Research	0
+q61	Import notes/Import from Samsung Notes	0
+q61	Linking notes and files/Embed files	0
+q61	Linking notes and files/PDFs	2
+q61	Obsidian Publish/Media files	0
+q61	Obsidian Publish/Publish limitations	0
+q61	Obsidian Web Clipper/Highlighter	0
+q61	User interface/More options menu	1
+q62	Extending Obsidian/Obsidian CLI	0
+q62	Import notes/Import HTML files	0
+q62	Obsidian Publish/Collaborate on a Publish site	0
+q62	Obsidian Publish/Custom domains	1
+q62	Obsidian Publish/Customize your site	0
+q62	Obsidian Publish/Headless Publish	0
+q62	Obsidian Publish/Introduction to Obsidian Publish	0
+q62	Obsidian Publish/Manage sites	0
+q62	Obsidian Publish/Permalinks	2
+q62	Obsidian Publish/Publish limitations	0
+q62	Obsidian Publish/Publish your content	0
+q62	Obsidian Publish/SEO	1
+q62	Obsidian Publish/Security and privacy	0
+q62	Obsidian Publish/Set up Obsidian Publish	0
+q62	Obsidian Web Clipper/Templates	0
+q62	Obsidian Web Clipper/Variables	0
+q62	User interface/More options menu	0
+q63	Contributing to Obsidian/Style guide	0
+q63	Extending Obsidian/Obsidian CLI	0
+q63	Home	0
+q63	Licenses and payment/Refund policy	0
+q63	Obsidian Publish/Analytics	2
+q63	Obsidian Publish/Collaborate on a Publish site	0
+q63	Obsidian Publish/Custom domains	0
+q63	Obsidian Publish/Customize your site	0
+q63	Obsidian Publish/Headless Publish	0
+q63	Obsidian Publish/Introduction to Obsidian Publish	0
+q63	Obsidian Publish/Manage sites	0
+q63	Obsidian Publish/Publish limitations	0
+q63	Obsidian Publish/Publish your content	0
+q63	Obsidian Publish/SEO	0
+q63	Obsidian Publish/Security and privacy	0
+q63	Obsidian Publish/Set up Obsidian Publish	0
+q63	Obsidian Web Clipper/Variables	0
+q63	Plugins/File explorer	0
+q64	Editing and formatting/Basic formatting syntax	0
+q64	Extending Obsidian/Obsidian CLI	0
+q64	Files and folders/Manage notes	0
+q64	Getting started/Create your first note	0
+q64	Getting started/Glossary	0
+q64	Getting started/Link notes	0
+q64	Import notes/Import HTML files	0
+q64	Import notes/Import from Evernote	0
+q64	Import notes/Import from Microsoft OneNote	0
+q64	Import notes/Importer templates	0
+q64	Linking notes and files/Internal links	0
+q64	Obsidian Publish/Collaborate on a Publish site	0
+q64	Obsidian Publish/Custom domains	0
+q64	Obsidian Publish/Customize your site	0
+q64	Obsidian Publish/Headless Publish	0
+q64	Obsidian Publish/Introduction to Obsidian Publish	0
+q64	Obsidian Publish/Manage sites	0
+q64	Obsidian Publish/Permalinks	0
+q64	Obsidian Publish/SEO	1
+q64	Obsidian Publish/Security and privacy	0
+q64	Obsidian Publish/Set up Obsidian Publish	0
+q64	Obsidian Publish/Social media link previews	2
+q64	Obsidian Web Clipper/Variables	0
+q64	Plugins/Backlinks	0
+q64	Plugins/Daily notes	0
+q64	Plugins/File explorer	0
+q64	Plugins/Page preview	0
+q64	User interface/More options menu	0
+q65	Bases/Functions	0
+q65	Obsidian Publish/Analytics	0
+q65	Obsidian Publish/Collaborate on a Publish site	0
+q65	Obsidian Publish/Custom domains	0
+q65	Obsidian Publish/Customize your site	0
+q65	Obsidian Publish/Headless Publish	0
+q65	Obsidian Publish/Introduction to Obsidian Publish	0
+q65	Obsidian Publish/Manage sites	0
+q65	Obsidian Publish/Publish limitations	0
+q65	Obsidian Publish/Publish your content	0
+q65	Obsidian Publish/SEO	2
+q65	Obsidian Publish/Security and privacy	0
+q65	Obsidian Publish/Set up Obsidian Publish	0
+q65	Obsidian Web Clipper/Logic	0
+q65	Obsidian Web Clipper/Variables	0
+q65	Teams/Publishing for teams	0
+q66	Extending Obsidian/Obsidian CLI	0
+q66	Extending Obsidian/Obsidian Headless	0
+q66	Files and folders/Manage vaults	0
+q66	Getting started/Sync your notes across devices	0
+q66	Obsidian Sync/Frequently asked questions	0
+q66	Obsidian Sync/Headless Sync	0
+q66	Obsidian Sync/Introduction to Obsidian Sync	0
+q66	Obsidian Sync/Local and remote vaults	0
+q66	Obsidian Sync/Plans and storage limits	0
+q66	Obsidian Sync/Security and privacy	0
+q66	Obsidian Sync/Set up Obsidian Sync	0
+q66	Obsidian Sync/Status icon and messages	0
+q66	Obsidian Sync/Switch to Obsidian Sync	0
+q66	Obsidian Sync/Sync regions	2
+q66	Obsidian Sync/Sync settings and selective syncing	0
+q66	Obsidian Sync/Upgrade Sync encryption	0
+q66	Obsidian Sync/Version history	0
+q66	Teams/Syncing for teams	0
+q67	Getting started/Back up your Obsidian files	0
+q67	Getting started/Sync your notes across devices	0
+q67	Obsidian Sync/Collaborate on a shared vault	0
+q67	Obsidian Sync/Frequently asked questions	1
+q67	Obsidian Sync/Introduction to Obsidian Sync	0
+q67	Obsidian Sync/Local and remote vaults	0
+q67	Obsidian Sync/Plans and storage limits	2
+q67	Obsidian Sync/Security and privacy	0
+q67	Obsidian Sync/Set up Obsidian Sync	0
+q67	Obsidian Sync/Status icon and messages	0
+q67	Obsidian Sync/Sync regions	0
+q67	Obsidian Sync/Sync settings and selective syncing	0
+q67	Obsidian Sync/Version history	0
+q67	Obsidian/About Obsidian	0
+q67	Obsidian/Obsidian for Android	0
+q67	Plugins/File recovery	0
+q67	Teams/Syncing for teams	0
+q68	Getting started/Back up your Obsidian files	0
+q68	Getting started/Sync your notes across devices	0
+q68	Obsidian Publish/Collaborate on a Publish site	0
+q68	Obsidian Publish/Introduction to Obsidian Publish	0
+q68	Obsidian Sync/Collaborate on a shared vault	2
+q68	Obsidian Sync/Frequently asked questions	0
+q68	Obsidian Sync/Headless Sync	0
+q68	Obsidian Sync/Introduction to Obsidian Sync	0
+q68	Obsidian Sync/Local and remote vaults	0
+q68	Obsidian Sync/Plans and storage limits	0
+q68	Obsidian Sync/Set up Obsidian Sync	0
+q68	Obsidian Sync/Sync settings and selective syncing	0
+q68	Obsidian Sync/Version history	0
+q68	Teams/Obsidian for teams	0
+q68	Teams/Publishing for teams	0
+q68	Teams/Syncing for teams	1
+q69	Bases/Layouts/Cards view	0
+q69	Bases/Layouts/Map view	0
+q69	Contributing to Obsidian/Style guide	0
+q69	Editing and formatting/Callouts	0
+q69	Getting started/Glossary	0
+q69	Getting started/Sync your notes across devices	0
+q69	Home	0
+q69	Obsidian Sync/Frequently asked questions	0
+q69	Obsidian Sync/Introduction to Obsidian Sync	0
+q69	Obsidian Sync/Plans and storage limits	0
+q69	Obsidian Sync/Security and privacy	0
+q69	Obsidian Sync/Set up Obsidian Sync	0
+q69	Obsidian Sync/Status icon and messages	2
+q69	Obsidian Sync/Switch to Obsidian Sync	0
+q69	Obsidian Sync/Sync settings and selective syncing	0
+q69	Obsidian Sync/Version history	0
+q69	Obsidian Web Clipper/Reader	0
+q69	Teams/Commercial license	0
+q69	User interface/Appearance	0
+q69	User interface/Ribbon	0
+q69	User interface/Settings	0
+q69	User interface/Status bar	0
+q70	Editing and formatting/Basic formatting syntax	0
+q70	Editing and formatting/Obsidian Flavored Markdown	0
+q70	Extending Obsidian/Obsidian CLI	0
+q70	Files and folders/How Obsidian stores data	0
+q70	Getting started/Create your first note	0
+q70	Home	0
+q70	Import notes/Import HTML files	0
+q70	Linking notes and files/Embed files	0
+q70	Linking notes and files/PDFs	0
+q70	Obsidian Publish/Social media link previews	0
+q70	Obsidian Web Clipper/Clip web pages	1
+q70	Obsidian Web Clipper/Highlighter	2
+q70	Obsidian Web Clipper/Introduction to Obsidian Web Clipper	1
+q70	Obsidian Web Clipper/Troubleshoot Web Clipper	0
+q70	Obsidian Web Clipper/Variables	0
+q70	Obsidian/Obsidian for iOS and iPadOS	0
+q70	Plugins/Canvas	0
+q70	Plugins/Core plugins	0
+q70	Plugins/Search	0
+q70	Plugins/Web viewer	0
+q70	User interface/Drag and drop	0
+q71	Bases/Bases syntax	0
+q71	Bases/Layouts/Table view	0
+q71	Bases/Views	0
+q71	Contributing to Obsidian/Style guide	0
+q71	Extending Obsidian/Community directory	0
+q71	Extending Obsidian/Skills	0
+q71	Import notes/Import HTML files	0
+q71	Linking notes and files/Aliases	0
+q71	Obsidian Publish/Media files	0
+q71	Obsidian Web Clipper/Clip web pages	0
+q71	Obsidian Web Clipper/Highlighter	0
+q71	Obsidian Web Clipper/Interpreter	2
+q71	Obsidian Web Clipper/Introduction to Obsidian Web Clipper	1
+q71	Obsidian Web Clipper/Logic	0
+q71	Obsidian Web Clipper/Reader	0
+q71	Obsidian Web Clipper/Templates	0
+q71	Obsidian Web Clipper/Troubleshoot Web Clipper	0
+q71	Obsidian Web Clipper/Variables	0
+q71	Plugins/Page preview	0
+q72	Bases/Bases syntax	0
+q72	Bases/Introduction to Bases	0
+q72	Bases/Layouts/Map view	0
+q72	Bases/Views	0
+q72	Editing and formatting/Advanced formatting syntax	0
+q72	Getting started/Create your first note	0
+q72	Getting started/Glossary	0
+q72	Getting started/Link notes	0
+q72	Import notes/Import from Airtable	0
+q72	Import notes/Import from Microsoft OneNote	0
+q72	Obsidian Sync/Security and privacy	0
+q72	Obsidian Web Clipper/Clip web pages	0
+q72	Plugins/Backlinks	0
+q72	Plugins/Canvas	1
+q72	Plugins/Core plugins	0
+q72	Plugins/Footnotes view	0
+q72	Plugins/Graph view	2
+q72	User interface/More options menu	0
+q72	User interface/Tabs	0
+q73	Contributing to Obsidian/Style guide	0
+q73	Editing and formatting/Editing shortcuts	0
+q73	Editing and formatting/Find and replace	0
+q73	Editing and formatting/Folding	0
+q73	Extending Obsidian/Community plugins	0
+q73	Extending Obsidian/Obsidian CLI	0
+q73	Getting started/Download and install Obsidian	0
+q73	Getting started/Glossary	0
+q73	Obsidian Publish/Headless Publish	0
+q73	Obsidian Publish/Publish your content	0
+q73	Obsidian Sync/Headless Sync	0
+q73	Obsidian Web Clipper/Clip web pages	0
+q73	Plugins/Command palette	2
+q73	Plugins/Core plugins	0
+q73	Plugins/Graph view	0
+q73	Plugins/Slash commands	1
+q73	Plugins/Slides	0
+q73	Plugins/Templates	0
+q73	User interface/Hotkeys	1
+q73	User interface/Settings	0
+q73	User interface/Tabs	0
+q74	Bases/Bases syntax	0
+q74	Contributing to Obsidian/Style guide	0
+q74	Editing and formatting/Basic formatting syntax	0
+q74	Editing and formatting/Find and replace	0
+q74	Extending Obsidian/Community directory	0
+q74	Extending Obsidian/Obsidian CLI	0
+q74	Files and folders/Manage notes	0
+q74	Getting started/Create your first note	0
+q74	Getting started/Glossary	0
+q74	Getting started/Link notes	0
+q74	Getting started/Mobile app	0
+q74	Help and support	0
+q74	Import notes/Import from Evernote	0
+q74	Import notes/Import from Microsoft OneNote	0
+q74	Import notes/Import from Samsung Notes	0
+q74	Linking notes and files/Aliases	0
+q74	Linking notes and files/Embed files	0
+q74	Linking notes and files/Internal links	0
+q74	Obsidian Publish/Introduction to Obsidian Publish	0
+q74	Obsidian Publish/Permalinks	0
+q74	Obsidian Sync/Local and remote vaults	0
+q74	Obsidian Sync/Plans and storage limits	0
+q74	Obsidian Sync/Set up Obsidian Sync	0
+q74	Obsidian Sync/Troubleshoot Obsidian Sync	0
+q74	Obsidian/Obsidian for iOS and iPadOS	0
+q74	Plugins/Backlinks	0
+q74	Plugins/Bookmarks	2
+q74	Plugins/Core plugins	0
+q74	Plugins/Daily notes	0
+q74	Plugins/File explorer	0
+q74	Plugins/Note composer	0
+q74	Plugins/Slides	0
+q74	Plugins/Unique note creator	0
+q74	Teams/Security considerations for teams	0
+q74	User interface/More options menu	0
+q74	User interface/Settings	0
+q75	Bases/Bases syntax	0
+q75	Bases/Formulas	0
+q75	Bases/Functions	0
+q75	Editing and formatting/Properties	0
+q75	Extending Obsidian/Obsidian CLI	0
+q75	Extending Obsidian/Obsidian URI	0
+q75	Files and folders/Accepted file formats	0
+q75	Import notes/Import from Evernote	0
+q75	Import notes/Import from Logseq	0
+q75	Import notes/Import from Microsoft OneNote	0
+q75	Import notes/Importer templates	0
+q75	Linking notes and files/Embed files	0
+q75	Obsidian Web Clipper/Highlighter	0
+q75	Obsidian Web Clipper/Templates	0
+q75	Obsidian Web Clipper/Variables	0
+q75	Obsidian/Obsidian for iOS and iPadOS	0
+q75	Plugins/Core plugins	0
+q75	Plugins/Daily notes	1
+q75	Plugins/Note composer	0
+q75	Plugins/Templates	2
+q75	User interface/Drag and drop	0
+q75	User interface/Hotkeys	0
+q76	Bases/Functions	0
+q76	Bases/Layouts/Map view	0
+q76	Extending Obsidian/Obsidian CLI	0
+q76	Extending Obsidian/Obsidian URI	0
+q76	Extending Obsidian/Skills	0
+q76	Files and folders/Manage notes	0
+q76	Getting started/Create your first note	0
+q76	Getting started/Link notes	0
+q76	Getting started/Mobile app	0
+q76	Import notes/Import from Evernote	0
+q76	Import notes/Import from Microsoft OneNote	0
+q76	Linking notes and files/Embed files	0
+q76	Linking notes and files/Internal links	0
+q76	Obsidian Web Clipper/Interpreter	0
+q76	Obsidian/Obsidian for iOS and iPadOS	0
+q76	Plugins/Backlinks	0
+q76	Plugins/Core plugins	0
+q76	Plugins/File explorer	0
+q76	Plugins/Quick switcher	0
+q76	Plugins/Random note	2
+q76	Plugins/Unique note creator	0
+q76	User interface/More options menu	0
+q77	Bases/Bases syntax	0
+q77	Bases/Create a base	0
+q77	Bases/Formulas	0
+q77	Bases/Introduction to Bases	1
+q77	Bases/Layouts/Kanban view	0
+q77	Bases/Layouts/Table view	1
+q77	Bases/Views	0
+q77	Contributing to Obsidian/Style guide	0
+q77	Editing and formatting/Advanced formatting syntax	2
+q77	Editing and formatting/Basic formatting syntax	0
+q77	Editing and formatting/Tags	0
+q77	Getting started/Glossary	0
+q77	Getting started/Import notes	0
+q77	Import notes/Import CSV files	0
+q77	Import notes/Import from Airtable	0
+q77	Import notes/Import from Evernote	0
+q77	Import notes/Import from Microsoft OneNote	0
+q77	Import notes/Import from Notion	0
+q77	Linking notes and files/Internal links	0
+q77	Linking notes and files/PDFs	0
+q77	Obsidian Publish/Headless Publish	0
+q77	Obsidian Publish/Publish limitations	0
+q77	Obsidian Web Clipper/Filters	0
+q77	Plugins/Core plugins	0
+q78	Bases/Layouts/Table view	0
+q78	Contributing to Obsidian/Style guide	0
+q78	Editing and formatting/Editing shortcuts	2
+q78	Editing and formatting/Find and replace	0
+q78	Editing and formatting/Folding	0
+q78	Extending Obsidian/Community plugins	0
+q78	Extending Obsidian/Obsidian CLI	0
+q78	Getting started/Glossary	0
+q78	Getting started/Mobile app	0
+q78	Obsidian Web Clipper/Clip web pages	0
+q78	Obsidian Web Clipper/Highlighter	0
+q78	Obsidian Web Clipper/Reader	0
+q78	Plugins/Command palette	1
+q78	Plugins/Quick switcher	0
+q78	Plugins/Templates	0
+q78	User interface/Hotkeys	2
+q78	User interface/Settings	0
+q78	User interface/Tabs	0
+q79	Extending Obsidian/Obsidian CLI	0
+q79	Extending Obsidian/Obsidian URI	0
+q79	Extending Obsidian/Skills	0
+q79	Getting started/Back up your Obsidian files	0
+q79	Getting started/Import notes	0
+q79	Getting started/Sync your notes across devices	1
+q79	Import notes/Import from Airtable	0
+q79	Import notes/Import from Logseq	0
+q79	Import notes/Import from Notion	0
+q79	Obsidian Sync/Frequently asked questions	1
+q79	Obsidian Sync/Introduction to Obsidian Sync	0
+q79	Obsidian Sync/Local and remote vaults	0
+q79	Obsidian Sync/Set up Obsidian Sync	0
+q79	Obsidian Sync/Switch to Obsidian Sync	0
+q79	Obsidian Sync/Troubleshoot Obsidian Sync	0
+q79	Obsidian Web Clipper/Clip web pages	0
+q79	Obsidian/About Obsidian	0
+q79	Teams/Deploy Obsidian across your team	1
+q79	Teams/Security considerations for teams	0
+q79	Teams/Syncing for teams	1
+q80	Bases/Bases syntax	0
+q80	Bases/Formulas	0
+q80	Bases/Functions	0
+q80	Bases/Introduction to Bases	0
+q80	Bases/Layouts/Map view	0
+q80	Bases/Views	0
+q80	Contributing to Obsidian/Developers	0
+q80	Contributing to Obsidian/Style guide	0
+q80	Editing and formatting/Advanced formatting syntax	2
+q80	Editing and formatting/Basic formatting syntax	0
+q80	Getting started/Glossary	0
+q80	Getting started/Link notes	0
+q80	Obsidian Sync/Local and remote vaults	0
+q80	Obsidian Web Clipper/Filters	0
+q80	Obsidian/About Obsidian	0
+q80	Obsidian/Credits	0
+q80	Plugins/Canvas	1
+q80	Plugins/Graph view	0
+q81	Bases/Formulas	0
+q81	Editing and formatting/Attachments	0
+q81	Extending Obsidian/Obsidian CLI	0
+q81	Files and folders/Configuration folder	0
+q81	Files and folders/How Obsidian stores data	0
+q81	Files and folders/Manage vaults	2
+q81	Getting started/Back up your Obsidian files	0
+q81	Getting started/Create a vault	1
+q81	Getting started/Glossary	0
+q81	Obsidian Publish/Collaborate on a Publish site	0
+q81	Obsidian Publish/Introduction to Obsidian Publish	0
+q81	Obsidian Sync/Collaborate on a shared vault	0
+q81	Obsidian Sync/Frequently asked questions	0
+q81	Obsidian Sync/Headless Sync	0
+q81	Obsidian Sync/Local and remote vaults	0
+q81	Obsidian Sync/Plans and storage limits	0
+q81	Obsidian Sync/Security and privacy	0
+q81	Obsidian Sync/Set up Obsidian Sync	0
+q81	Obsidian Sync/Switch to Obsidian Sync	0
+q81	Obsidian Sync/Sync settings and selective syncing	0
+q81	Obsidian Sync/Version history	0
+q81	Obsidian/Obsidian for Android	0
+q81	Plugins/File explorer	0
+q81	Teams/Deploy Obsidian across your team	0
+q81	Teams/Syncing for teams	0
+q81	User interface/Settings	0
+q82	Bases/Introduction to Bases	0
+q82	Bases/Views	0
+q82	Contributing to Obsidian/Style guide	0
+q82	Extending Obsidian/Obsidian CLI	0
+q82	Files and folders/How Obsidian stores data	0
+q82	Getting started/Glossary	0
+q82	Getting started/Mobile app	0
+q82	Import notes/Import from Notion	0
+q82	Obsidian Publish/Manage sites	0
+q82	Plugins/Core plugins	0
+q82	Plugins/Workspaces	2
+q82	User interface/Hotkeys	0
+q82	User interface/Ribbon	1
+q82	User interface/Settings	0
+q82	User interface/Sidebar	2
+q82	User interface/Status bar	0
+q82	User interface/Tabs	1
+q82	User interface/Workspace	2
+q83	Extending Obsidian/Obsidian CLI	0
+q83	Obsidian Publish/Analytics	0
+q83	Obsidian Publish/Collaborate on a Publish site	0
+q83	Obsidian Publish/Custom domains	1
+q83	Obsidian Publish/Customize your site	2
+q83	Obsidian Publish/Headless Publish	0
+q83	Obsidian Publish/Introduction to Obsidian Publish	1
+q83	Obsidian Publish/Manage sites	1
+q83	Obsidian Publish/Permalinks	0
+q83	Obsidian Publish/Publish limitations	0
+q83	Obsidian Publish/Publish your content	0
+q83	Obsidian Publish/SEO	1
+q83	Obsidian Publish/Security and privacy	0
+q83	Obsidian Publish/Set up Obsidian Publish	1
+q83	Obsidian Web Clipper/Variables	0
+q83	Teams/Publishing for teams	0
+q84	Contributing to Obsidian/Style guide	0
+q84	Import notes/Import HTML files	0
+q84	Import notes/Importer	0
+q84	Import notes/Importer templates	0
+q84	Obsidian Web Clipper/Clip web pages	0
+q84	Obsidian Web Clipper/Filters	2
+q84	Obsidian Web Clipper/Highlighter	0
+q84	Obsidian Web Clipper/Interpreter	1
+q84	Obsidian Web Clipper/Introduction to Obsidian Web Clipper	1
+q84	Obsidian Web Clipper/Logic	1
+q84	Obsidian Web Clipper/Templates	2
+q84	Obsidian Web Clipper/Troubleshoot Web Clipper	0
+q84	Obsidian Web Clipper/Variables	2
+q85	Editing and formatting/Find and replace	1
+q85	Extending Obsidian/Obsidian CLI	0
+q85	Extending Obsidian/Obsidian URI	0
+q85	Files and folders/Configuration folder	0
+q85	Files and folders/How Obsidian stores data	0
+q85	Files and folders/Manage vaults	0
+q85	Getting started/Create a vault	0
+q85	Getting started/Glossary	0
+q85	Licenses and payment/Catalyst license	0
+q85	Linking notes and files/Embed files	0
+q85	Linking notes and files/Internal links	0
+q85	Linking notes and files/PDFs	0
+q85	Obsidian Sync/Status icon and messages	0
+q85	Obsidian Sync/Switch to Obsidian Sync	0
+q85	Obsidian/Early access versions	0
+q85	Plugins/Core plugins	0
+q85	Plugins/File explorer	0
+q85	Plugins/Search	2
+q85	User interface/Drag and drop	0
+q86	Contributing to Obsidian/Developers	0
+q86	Contributing to Obsidian/Financial contributions	2
+q86	Contributing to Obsidian/Translations	0
+q86	Extending Obsidian/Community directory	0
+q86	Extending Obsidian/Community plugins	0
+q86	Extending Obsidian/Skills	0
+q86	Getting started/Back up your Obsidian files	0
+q86	Getting started/Download and install Obsidian	0
+q86	Getting started/Import notes	0
+q86	Getting started/Update Obsidian	0
+q86	Help and support	0
+q86	Home	0
+q86	Import notes/Import from Craft	0
+q86	Import notes/Importer	0
+q86	Import notes/Importer templates	0
+q86	Licenses and payment/Catalyst license	2
+q86	Licenses and payment/Education and non-profit discount	1
+q86	Licenses and payment/Introduction to licenses and payment	2
+q86	Licenses and payment/Obsidian Credit	1
+q86	Licenses and payment/Refund policy	1
+q86	Licenses and payment/Sales tax	1
+q86	Obsidian Publish/Introduction to Obsidian Publish	0
+q86	Obsidian Sync/Introduction to Obsidian Sync	0
+q86	Obsidian Sync/Switch to Obsidian Sync	0
+q86	Obsidian/About Obsidian	0
+q86	Obsidian/Credits	0
+q86	Obsidian/Early access versions	0
+q86	Teams/Commercial license	2
+q86	Teams/Deploy Obsidian across your team	0
+q86	Teams/Security considerations for teams	0
+q87	Bases/Bases syntax	0
+q87	Bases/Formulas	0
+q87	Bases/Introduction to Bases	0
+q87	Editing and formatting/HTML content	0
+q87	Editing and formatting/Properties	0
+q87	Files and folders/Configuration folder	1
+q87	Files and folders/How Obsidian stores data	2
+q87	Getting started/Back up your Obsidian files	0
+q87	Getting started/Create a vault	1
+q87	Getting started/Import notes	0
+q87	Getting started/Sync your notes across devices	1
+q87	Import notes/Import CSV files	0
+q87	Import notes/Import from Google Keep	0
+q87	Import notes/Import from Tomboy and Gnote	0
+q87	Obsidian Publish/Security and privacy	0
+q87	Obsidian Sync/Frequently asked questions	0
+q87	Obsidian Sync/Plans and storage limits	0
+q87	Obsidian Sync/Security and privacy	1
+q87	Obsidian Sync/Switch to Obsidian Sync	0
+q87	Obsidian/2-factor authentication	0
+q87	Obsidian/Obsidian for Android	0
+q87	Plugins/File recovery	0
+q87	Plugins/Graph view	0
+q87	User interface/Hotkeys	0
+q87	User interface/Settings	0
+q88	Bases/Layouts/Kanban view	0
+q88	Contributing to Obsidian/Style guide	0
+q88	Editing and formatting/Editing shortcuts	0
+q88	Editing and formatting/Find and replace	0
+q88	Editing and formatting/Properties	0
+q88	Extending Obsidian/Obsidian CLI	0
+q88	Files and folders/Manage notes	2
+q88	Files and folders/Manage vaults	0
+q88	Import notes/Import from Airtable	0
+q88	Import notes/Import from Evernote	0
+q88	Import notes/Import from Microsoft OneNote	0
+q88	Import notes/Importer templates	0
+q88	Linking notes and files/Aliases	0
+q88	Obsidian Publish/Customize your site	0
+q88	Obsidian Publish/Permalinks	0
+q88	Obsidian Publish/Publish your content	0
+q88	Obsidian Sync/Version history	0
+q88	Plugins/Canvas	0
+q88	Plugins/File explorer	2
+q88	User interface/More options menu	0
+q88	User interface/Settings	0
+q89	Contributing to Obsidian/Style guide	0
+q89	Files and folders/Symbolic links and junctions	0
+q89	Getting started/Back up your Obsidian files	0
+q89	Getting started/Sync your notes across devices	1
+q89	Obsidian Sync/Frequently asked questions	1
+q89	Obsidian Sync/Headless Sync	0
+q89	Obsidian Sync/Introduction to Obsidian Sync	1
+q89	Obsidian Sync/Local and remote vaults	0
+q89	Obsidian Sync/Plans and storage limits	0
+q89	Obsidian Sync/Security and privacy	0
+q89	Obsidian Sync/Set up Obsidian Sync	1
+q89	Obsidian Sync/Status icon and messages	0
+q89	Obsidian Sync/Sync regions	0
+q89	Obsidian Sync/Sync settings and selective syncing	2
+q89	Obsidian Sync/Troubleshoot Obsidian Sync	0
+q89	Obsidian Sync/Version history	0
+q89	Obsidian/Obsidian for Android	0
+q89	Obsidian/Obsidian for iOS and iPadOS	0
+q89	Plugins/Core plugins	0
+q89	Plugins/File recovery	0
+q90	Bases/Formulas	0
+q90	Getting started/Create your first note	0
+q90	Getting started/Glossary	0
+q90	Getting started/Link notes	1
+q90	Import notes/Import from Microsoft OneNote	0
+q90	Import notes/Import from Notion	0
+q90	Linking notes and files/Internal links	1
+q90	Obsidian Sync/Local and remote vaults	0
+q90	Obsidian Sync/Security and privacy	0
+q90	Obsidian Sync/Set up Obsidian Sync	0
+q90	Obsidian Sync/Status icon and messages	0
+q90	Obsidian Sync/Sync settings and selective syncing	0
+q90	Obsidian/About Obsidian	0
+q90	Obsidian/Obsidian for iOS and iPadOS	0
+q90	Plugins/Backlinks	2
+q90	Plugins/Canvas	1
+q90	Plugins/Core plugins	0
+q90	Plugins/Graph view	2
+q90	Teams/Security considerations for teams	0
+q90	User interface/More options menu	0
+q90	User interface/Tabs	0
+q91	Bases/Bases syntax	0
+q91	Editing and formatting/Attachments	2
+q91	Extending Obsidian/Obsidian CLI	0
+q91	Getting started/Back up your Obsidian files	0
+q91	Getting started/Glossary	0
+q91	Help and support	0
+q91	Import notes/Import from Airtable	0
+q91	Import notes/Import from Google Keep	0
+q91	Obsidian Sync/Collaborate on a shared vault	0
+q91	Obsidian Sync/Plans and storage limits	0
+q91	Obsidian Sync/Troubleshoot Obsidian Sync	0
+q91	Obsidian Sync/Version history	0
+q91	Obsidian Web Clipper/Clip web pages	0
+q91	Obsidian Web Clipper/Introduction to Obsidian Web Clipper	0
+q91	Obsidian Web Clipper/Variables	0
+q91	Obsidian/Credits	0
+q91	Obsidian/Obsidian for iOS and iPadOS	0
+q91	Plugins/Audio recorder	1
+q91	Plugins/Core plugins	0
+q91	User interface/Drag and drop	0
+q91	User interface/Settings	0
+q92	Contributing to Obsidian/Developers	2
+q92	Extending Obsidian/CSS snippets	0
+q92	Extending Obsidian/Community directory	0
+q92	Extending Obsidian/Community plugins	1
+q92	Extending Obsidian/Obsidian CLI	0
+q92	Extending Obsidian/Plugin security	0
+q92	Extending Obsidian/Themes	0
+q92	Getting started/Glossary	0
+q92	Obsidian Publish/Customize your site	0
+q92	Obsidian/About Obsidian	0
+q92	Obsidian/Credits	0
+q92	Obsidian/Early access versions	0
+q92	Plugins/Backlinks	0
+q92	Plugins/Core plugins	0
+q92	User interface/Appearance	0
+q92	User interface/Settings	0
+q93	Contributing to Obsidian/Developers	1
+q93	Contributing to Obsidian/Financial contributions	0
+q93	Contributing to Obsidian/Style guide	2
+q93	Contributing to Obsidian/Translations	2
+q93	Extending Obsidian/Obsidian URI	0
+q93	Help and support	1
+q93	Home	0
+q93	Import notes/Importer	0
+q93	Obsidian Publish/Introduction to Obsidian Publish	0
+q93	Obsidian Sync/Sync settings and selective syncing	0
+q93	Obsidian Web Clipper/Interpreter	0
+q93	Obsidian Web Clipper/Variables	0
+q93	Obsidian/Credits	0
+q93	Teams/Publishing for teams	0
+q93	User interface/Language settings	1
+q93	User interface/Settings	0
+q94	Bases/Bases syntax	0
+q94	Bases/Formulas	0
+q94	Bases/Functions	0
+q94	Bases/Introduction to Bases	0
+q94	Bases/Layouts/List view	0
+q94	Bases/Layouts/Table view	0
+q94	Bases/Views	0
+q94	Editing and formatting/Basic formatting syntax	2
+q94	Editing and formatting/Obsidian Flavored Markdown	1
+q94	Editing and formatting/Properties	1
+q94	Editing and formatting/Tags	0
+q94	Extending Obsidian/Obsidian CLI	0
+q94	Files and folders/Manage notes	0
+q94	Import notes/Import from Google Keep	0
+q94	Import notes/Import from Logseq	0
+q94	Obsidian Publish/Publish your content	0
+q94	Obsidian Web Clipper/Filters	0
+q94	Plugins/Search	1
+q94	Plugins/Web viewer	0
+q94	Plugins/Workspaces	0
+q94	User interface/Appearance	0
+q95	Contributing to Obsidian/Developers	0
+q95	Contributing to Obsidian/Translations	0
+q95	Extending Obsidian/CSS snippets	0
+q95	Extending Obsidian/Community plugins	0
+q95	Extending Obsidian/Obsidian CLI	1
+q95	Extending Obsidian/Obsidian Headless	1
+q95	Extending Obsidian/Obsidian URI	0
+q95	Extending Obsidian/Skills	2
+q95	Extending Obsidian/Themes	0
+q95	Getting started/Download and install Obsidian	0
+q95	Getting started/Import notes	0
+q95	Help and support	0
+q95	Import notes/Importer	0
+q95	Import notes/Importer templates	0
+q95	Linking notes and files/Aliases	0
+q95	Obsidian Publish/Introduction to Obsidian Publish	0
+q95	Obsidian Sync/Headless Sync	1
+q95	Obsidian Sync/Introduction to Obsidian Sync	0
+q95	Obsidian Web Clipper/Interpreter	1
+q95	Obsidian Web Clipper/Introduction to Obsidian Web Clipper	0
+q95	Obsidian Web Clipper/Troubleshoot Web Clipper	0
+q95	Obsidian/About Obsidian	0
+q95	Obsidian/Credits	0
+q95	Obsidian/Obsidian for iOS and iPadOS	0
+q95	Plugins/Core plugins	0
+q95	Teams/Commercial license	0
+q95	Teams/Deploy Obsidian across your team	0
+q95	Teams/Obsidian for teams	0
+q95	User interface/Settings	0
+q96	Contributing to Obsidian/Developers	0
+q96	Editing and formatting/Properties	0
+q96	Extending Obsidian/Community directory	0
+q96	Extending Obsidian/Community plugins	0
+q96	Extending Obsidian/Obsidian CLI	2
+q96	Extending Obsidian/Obsidian Headless	1
+q96	Extending Obsidian/Obsidian URI	2
+q96	Extending Obsidian/Skills	1
+q96	Getting started/Update Obsidian	0
+q96	Import notes/Import from Airtable	0
+q96	Import notes/Importer	0
+q96	Obsidian Publish/Analytics	0
+q96	Obsidian Publish/Headless Publish	1
+q96	Obsidian Publish/Social media link previews	0
+q96	Obsidian Publish/Troubleshoot Obsidian Publish	0
+q96	Obsidian Sync/Headless Sync	1
+q96	Obsidian/About Obsidian	0
+q96	Obsidian/Credits	0
+q96	Teams/Deploy Obsidian across your team	0
+q96	Teams/Publishing for teams	0
+q96	User interface/Settings	0
+q97	Bases/Bases syntax	0
+q97	Bases/Functions	0
+q97	Contributing to Obsidian/Style guide	0
+q97	Editing and formatting/Basic formatting syntax	0
+q97	Editing and formatting/Editing shortcuts	0
+q97	Editing and formatting/Obsidian Flavored Markdown	1
+q97	Editing and formatting/Tags	0
+q97	Extending Obsidian/Community plugins	0
+q97	Extending Obsidian/Obsidian URI	0
+q97	Import notes/Import from Logseq	0
+q97	Linking notes and files/Embed files	1
+q97	Linking notes and files/Internal links	2
+q97	Obsidian Publish/Permalinks	0
+q97	Obsidian Web Clipper/Filters	0
+q97	Plugins/Backlinks	0
+q97	Plugins/Bookmarks	0
+q97	Plugins/Outline	0
+q97	User interface/Settings	0
+q98	Bases/Bases syntax	0
+q98	Bases/Formulas	0
+q98	Editing and formatting/Advanced formatting syntax	0
+q98	Editing and formatting/Basic formatting syntax	0
+q98	Editing and formatting/Editing shortcuts	0
+q98	Editing and formatting/Properties	2
+q98	Editing and formatting/Tags	1
+q98	Extending Obsidian/CSS snippets	0
+q98	Extending Obsidian/Obsidian CLI	0
+q98	Getting started/Glossary	0
+q98	Import notes/Import from Apple Journal	0
+q98	Import notes/Importer templates	0
+q98	Linking notes and files/Aliases	1
+q98	Obsidian Web Clipper/Filters	0
+q98	Obsidian/Credits	0
+q98	Plugins/Format converter	1
+q98	User interface/Settings	0
+q99	Bases/Layouts/Map view	0
+q99	Contributing to Obsidian/Developers	0
+q99	Contributing to Obsidian/Financial contributions	0
+q99	Contributing to Obsidian/Translations	0
+q99	Extending Obsidian/Community plugins	0
+q99	Extending Obsidian/Obsidian CLI	0
+q99	Extending Obsidian/Obsidian URI	0
+q99	Extending Obsidian/Themes	0
+q99	Files and folders/How Obsidian stores data	0
+q99	Getting started/Back up your Obsidian files	0
+q99	Getting started/Import notes	0
+q99	Help and support	2
+q99	Home	0
+q99	Import notes/Importer	0
+q99	Licenses and payment/Catalyst license	0
+q99	Obsidian Publish/Introduction to Obsidian Publish	0
+q99	Obsidian Publish/Troubleshoot Obsidian Publish	0
+q99	Obsidian/Community code of conduct	1
+q99	Obsidian/Credits	0
+q99	User interface/Settings	0
+q100	Bases/Introduction to Bases	0
+q100	Bases/Views	0
+q100	Contributing to Obsidian/Style guide	0
+q100	Editing and formatting/Basic formatting syntax	0
+q100	Extending Obsidian/Community plugins	0
+q100	Extending Obsidian/Obsidian CLI	0
+q100	Getting started/Glossary	0
+q100	Getting started/Mobile app	0
+q100	Obsidian Publish/Manage sites	0
+q100	Plugins/Backlinks	0
+q100	Plugins/Bookmarks	0
+q100	Plugins/Core plugins	0
+q100	Plugins/File explorer	0
+q100	Plugins/Web viewer	0
+q100	Plugins/Workspaces	1
+q100	User interface/Drag and drop	2
+q100	User interface/More options menu	0
+q100	User interface/Settings	0
+q100	User interface/Sidebar	1
+q100	User interface/Tabs	2
+q100	User interface/Workspace	1

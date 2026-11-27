@@ -1,0 +1,43 @@
+100 queries (60 known-item, 40 topic) from queries.tsv, queries_new.tsv; 2341 judgments from qrels_claude.tsv
+no note graded 2 (left out of MRR): q35, q79
+
+Summary: each family at its best setting; LOO = setting chosen without the scored query
+method                     ver       setting  nDCG@10    MRR  known  topic    LOO  vs BM25      p     W/L/T  judged
+BM25 (plain)               v1              -    0.649  0.606  0.690  0.587  0.649   +0.019  0.114  34/17/49    100%
+BM25                       v3              -    0.630  0.583  0.682  0.551  0.630   +0.000    nan         -    100%
+PageRank                   v1          a=0.1    0.629  0.574  0.675  0.559  0.612   -0.017  0.033    0/6/94    100%
+HITS                       v2          a=0.2    0.637  0.605  0.686  0.564  0.632   +0.002  0.850  32/30/38    100%
+PRF gated                  v2              -    0.616  0.524  0.672  0.531  0.616   -0.014  0.240  20/25/55    100%
+Dense                      v3              -    0.706  0.708  0.715  0.692  0.706   +0.076  0.032  55/35/10    100%
+Hybrid                     v3          l=0.7    0.759  0.744  0.783  0.723  0.759   +0.129  0.000  60/25/15    100%
+Hybrid + HITS              v3          a=0.2    0.752  0.735  0.775  0.718  0.752   +0.122  0.000  61/20/19    100%
+Hybrid + PRF gated         v3              -    0.714  0.656  0.760  0.646  0.714   +0.085  0.000  57/23/20    100%
+Hybrid + PRF gated + HITS  v3          a=0.2    0.730  0.682  0.767  0.674  0.715   +0.085  0.000  56/24/20    100%
+  vs BM25 / p / W/L/T: LOO scores vs BM25 with heading weights + prefix matching (paired randomization test, 10k trials)
+  combined dense families use lambda=0.5 (fixed in advance)
+
+On top of dense retrieval: does adding links or link-gated feedback help? (LOO nDCG@10)
+  Hybrid + HITS               vs Hybrid (lambda=0.5)          +0.010 (p=0.406, W/L/T 37/31/32)
+  Hybrid + PRF gated          vs Hybrid (lambda=0.5)          -0.027 (p=0.022, W/L/T 19/24/57)
+  Hybrid + PRF gated + HITS   vs Hybrid + PRF gated           +0.001 (p=0.940, W/L/T 33/33/34)
+
+Feedback gate: fired on 66 of 100 queries; where it fired, nDCG changed by -0.022 on average (helped 20, hurt 25)
+
+Largest losses vs BM25 for the best v3 method (Hybrid (lambda=0.7))
+  q74 "star a note"  nDCG 1.00 -> 0.00
+      moved up (not relevant): Glossary, Basic formatting syntax, Manage notes   dropped out of top 10 (relevant): Bookmarks
+  q98 "editing frontmatter yaml"  nDCG 0.88 -> 0.36
+      moved up (not relevant): Glossary, Filters, Obsidian CLI   dropped out of top 10 (relevant): Format converter, Aliases
+  q19 "collapse heading"  nDCG 1.00 -> 0.63
+      moved up (not relevant): Views, Settings, Style guide   dropped out of top 10 (relevant): -
+  q51 "turn off restricted mode"  nDCG 1.00 -> 0.64
+      moved up (not relevant): Settings, Obsidian CLI, Views and editing mode   dropped out of top 10 (relevant): -
+  q47 "video embedding inside note"  nDCG 0.93 -> 0.59
+      moved up (not relevant): Accepted file formats, Glossary, Canvas   dropped out of top 10 (relevant): -
+
+plot saved: results_all/alpha_sweep.png
+
+Agreement with second assessor (qrels.tsv)
+  queries.tsv: 792 shared judgments, exact match 81.8%, relevant-vs-not 85.6%, kappa 0.472, weighted kappa 0.597
+  all: 792 shared judgments, exact match 81.8%, relevant-vs-not 85.6%, kappa 0.472, weighted kappa 0.597
+  (second assessor judged 34% as many pairs; skipping full re-scoring)

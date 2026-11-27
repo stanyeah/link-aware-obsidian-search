@@ -11,8 +11,11 @@ Every answer is saved immediately to qrels.tsv, so you can quit any time and
 resume later. Already-judged notes are skipped.
 
 Usage:
-    python judge.py                      # judge everything left in pool.json
+    python judge.py                      # judge everything left for queries.tsv
     python judge.py --query q07          # just one query
+    python judge.py --queries queries_new.tsv --audit 0.15
+                                         # audit: a random 15% of the pool for
+                                         # these queries (same sample every time)
     python judge.py --rejudge q03 q11    # consistency check: grade again into
                                          # qrels_rejudge.tsv without seeing old grades
 Keys:  0 / 1 / 2   grade      m  show more text      u  undo last
@@ -61,25 +64,33 @@ def main() -> None:
     import argparse
 
     ap = argparse.ArgumentParser(description="Judge pooled results.")
-    ap.add_argument("--queries", default="queries.tsv")
+    ap.add_argument("--queries", nargs="+", default=["queries.tsv"])
     ap.add_argument("--vault", default="data/obsidian-help")
     ap.add_argument("--pool", default="pool.json")
     ap.add_argument("--qrels", default="qrels.tsv")
     ap.add_argument("--query", nargs="+", help="only judge these query ids")
     ap.add_argument("--rejudge", nargs="+", metavar="QID",
                     help="grade these queries again into qrels_rejudge.tsv")
+    ap.add_argument("--audit", type=float, metavar="FRACTION",
+                    help="judge only a random sample of the pool (e.g. 0.15)")
+    ap.add_argument("--seed", type=int, default=410, help="random seed for --audit")
     args = ap.parse_args()
 
-    queries = {q.id: q for q in load_queries(args.queries)}
+    queries = {q.id: q for f in args.queries for q in load_queries(f)}
     notes = load_vault(args.vault).notes
     pool: dict[str, list[str]] = json.loads(Path(args.pool).read_text())
 
     qrels_path = Path("qrels_rejudge.tsv" if args.rejudge else args.qrels)
     qrels = load_qrels(qrels_path)
-    selected = args.rejudge or args.query or list(pool)
+    selected = [q for q in (args.rejudge or args.query or list(queries)) if q in queries]
 
-    todo = [(qid, nid) for qid in selected for nid in pool.get(qid, [])
-            if (qid, nid) not in qrels and nid in notes]
+    pairs = [(qid, nid) for qid in selected for nid in pool.get(qid, []) if nid in notes]
+    if args.audit:
+        import random
+        rng = random.Random(args.seed)
+        sample = set(rng.sample(sorted(pairs), round(len(pairs) * args.audit)))
+        pairs = [p for p in pairs if p in sample]
+    todo = [p for p in pairs if p not in qrels]
     if not todo:
         print(f"Nothing left to judge. {len(qrels)} judgments in {qrels_path}.")
         return

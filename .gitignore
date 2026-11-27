@@ -15,3 +15,6 @@ venv/
 # Scratch copies
 pool_old.json
 queries_draft.tsv
+
+# Model downloads and embedding cache (dense.py)
+.cache/

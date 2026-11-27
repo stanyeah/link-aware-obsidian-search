@@ -1,23 +1,28 @@
-"""Link-aware search: BM25, optional query expansion, and a link-graph prior.
+"""Link-aware search: BM25, optional dense retrieval, query expansion, and a
+link-graph score.
 
 Pipeline for one query:
-    1. Feedback (optional, feedback.py): expand the query with terms from
-       BM25's top 3 notes.   prf = "off" | "always" | "gated"
+    1. Feedback (optional, feedback.py): expand the query with terms from the
+       top 3 notes.   prf = "off" | "always" | "gated"
        "gated" expands only when those notes are linked to each other.
-    2. BM25 on the (expanded) query; keep the top `depth` notes.
-    3. Fusion with a link prior:
-           final(q, d) = (1 - alpha) * BM25_norm(q, d) + alpha * prior(d)
-       BM25_norm  BM25 divided by the best BM25 score for this query (0..1)
-       prior      "indegree" | "pagerank": global, the same for every query
-                  "hits": authority within this query's base set (hits.py)
-       alpha      0 = pure BM25, 1 = pure link score
+    2. Text score, for the top `depth` candidates:
+           text(q, d) = (1 - lam) * BM25_norm(q, d) + lam * dense_norm(q, d)
+       BM25_norm   BM25 (on the expanded query) / best BM25 score (0..1)
+       dense_norm  cosine similarity from dense.py, min-max scaled over the
+                   vault for this query (0..1); uses the original query
+       lam         0 = BM25 only (default), 1 = dense only. Needs fastembed.
+    3. Fusion with a link score:
+           final(q, d) = (1 - alpha) * text_norm(q, d) + alpha * link(d)
+       link   "indegree" | "pagerank": global, the same for every query
+              "hits": authority within this query's base set (hits.py)
+       alpha  0 = text only, 1 = link score only
 
-Only BM25's top `depth` notes are reranked, so a heavily linked note with
-almost no text match can't reach the top.
+Only the text score's top `depth` notes are reranked, so a heavily linked note
+that doesn't match the query can't reach the top.
 
 Usage:
     python search.py "how do i sync my phone"
-    python search.py "infinite whiteboard" --prf gated --prior hits --alpha 0.2
+    python search.py "infinite whiteboard" --dense 0.5 --prior hits --alpha 0.1
 """
 
 
@@ -26,6 +31,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from bm25 import BM25
+from dense import MODEL as DENSE_MODEL
 from feedback import is_coherent, rocchio
 from graph import hubs, in_links, priors
 from hits import query_authority
@@ -45,23 +51,61 @@ class SearchInfo:
 
 class Searcher:
     def __init__(self, vault_path: str, k1: float = 1.2, b: float = 0.75, title_weight: int = 3,
+                 heading_weight: int = 2, prefix_weight: float = 0.5,
                  prf_docs: int = 3, prf_terms: int = 5, prf_beta: float = 0.5,
-                 hits_root: int = 20, hits_max_in: int = 5):
+                 hits_root: int = 20, hits_max_in: int = 5,
+                 dense_model: str = DENSE_MODEL, embedder=None):
         self.notes = load_vault(vault_path).notes
-        self.bm25 = BM25(self.notes.values(), k1=k1, b=b, title_weight=title_weight)
+        self.bm25 = BM25(self.notes.values(), k1=k1, b=b, title_weight=title_weight,
+                         heading_weight=heading_weight, prefix_weight=prefix_weight)
         self.priors = priors(self.notes)
         self.in_links = in_links(self.notes)
         self.hubs = hubs(self.notes)
         self.prf_docs, self.prf_terms, self.prf_beta = prf_docs, prf_terms, prf_beta
         self.hits_root, self.hits_max_in = hits_root, hits_max_in
+        self.dense_model, self._embedder = dense_model, embedder
+        self._dense = None
+        self._dense_scores: dict[str, dict[str, float]] = {}
         self.last = SearchInfo()
 
-    def expand(self, query: str, mode: str) -> dict[str, float]:
+    @property
+    def dense(self):
+        """Dense index, built on first use (so BM25-only use never needs fastembed)."""
+        if self._dense is None:
+            from dense import DenseIndex
+            self._dense = DenseIndex(self.notes, self.dense_model, embedder=self._embedder)
+        return self._dense
+
+    def dense_scores(self, query: str) -> dict[str, float]:
+        if query not in self._dense_scores:
+            if len(self._dense_scores) > 256:
+                self._dense_scores.clear()
+            self._dense_scores[query] = self.dense.scores(query)
+        return self._dense_scores[query]
+
+    def text_ranking(self, terms: dict[str, float], query: str, lam: float,
+                     depth: int) -> list[tuple[str, float]]:
+        """BM25, or the BM25 + dense blend, as a ranked (id, score) list."""
+        bm = self.bm25.search(terms, k=depth)
+        if lam <= 0:
+            return bm
+        dense = self.dense_scores(query)
+        lo, hi = min(dense.values()), max(dense.values())
+        dense_norm = {n: (v - lo) / (hi - lo) if hi > lo else 0.0 for n, v in dense.items()}
+        bm_best = bm[0][1] if bm else 1.0
+        bm_norm = {n: s / bm_best for n, s in bm}
+        top_dense = sorted(dense_norm, key=lambda n: -dense_norm[n])[:depth]
+        pool = set(bm_norm) | set(top_dense)
+        mixed = [(n, (1 - lam) * bm_norm.get(n, 0.0) + lam * dense_norm.get(n, 0.0)) for n in pool]
+        mixed.sort(key=lambda x: (-x[1], x[0]))
+        return mixed[:depth]
+
+    def expand(self, query: str, mode: str, lam: float = 0.0) -> dict[str, float]:
         terms = self.bm25.query_terms(query)
         self.last = SearchInfo()
         if mode == "off":
             return terms
-        top = [nid for nid, _ in self.bm25.search(terms, k=self.prf_docs)]
+        top = [nid for nid, _ in self.text_ranking(terms, query, lam, self.prf_docs)]
         if len(top) < 2:
             return terms
         self.last.coherent = is_coherent(self.notes, self.in_links, top, self.hubs)
@@ -72,16 +116,18 @@ class Searcher:
         return expanded
 
     def search(self, query: str, prior: str = "none", alpha: float = 0.0, k: int = 10,
-               depth: int = 100, prf: str = "off") -> list[tuple[str, float]]:
+               depth: int = 100, prf: str = "off", lam: float = 0.0) -> list[tuple[str, float]]:
         if prior not in PRIORS:
             raise ValueError(f"prior must be one of {PRIORS}")
         if prf not in PRF_MODES:
             raise ValueError(f"prf must be one of {PRF_MODES}")
         if not 0.0 <= alpha <= 1.0:
             raise ValueError("alpha must be between 0 and 1")
+        if not 0.0 <= lam <= 1.0:
+            raise ValueError("lam (dense weight) must be between 0 and 1")
 
-        terms = self.expand(query, prf)
-        candidates = self.bm25.search(terms, k=depth)
+        terms = self.expand(query, prf, lam)
+        candidates = self.text_ranking(terms, query, lam, depth)
         if not candidates:
             return []
         if prior == "none" or alpha == 0:
@@ -92,7 +138,7 @@ class Searcher:
                                    self.hits_root, self.hits_max_in, skip=self.hubs)
         else:
             link = self.priors[prior]
-        best = candidates[0][1]
+        best = candidates[0][1] or 1.0
         fused = [(nid, (1 - alpha) * s / best + alpha * link.get(nid, 0.0)) for nid, s in candidates]
         fused.sort(key=lambda x: -x[1])
         return fused[:k]
@@ -108,12 +154,20 @@ if __name__ == "__main__":
     ap.add_argument("--alpha", type=float, default=0.0)
     ap.add_argument("--prf", choices=PRF_MODES, default="off",
                     help="query expansion from top results: off, always, or gated by links")
+    ap.add_argument("--dense", type=float, default=0.0, metavar="LAMBDA",
+                    help="weight of dense (embedding) retrieval, 0..1; needs fastembed")
+    ap.add_argument("--plain", action="store_true",
+                    help="v1 BM25: no heading weights, no prefix matching")
     ap.add_argument("-k", type=int, default=10)
     args = ap.parse_args()
 
-    s = Searcher(args.vault)
-    results = s.search(args.query, args.prior, args.alpha, args.k, prf=args.prf)
-    parts = ["BM25"]
+    s = Searcher(args.vault, **({"heading_weight": 1, "prefix_weight": 0.0} if args.plain else {}))
+    results = s.search(args.query, args.prior, args.alpha, args.k, prf=args.prf, lam=args.dense)
+    parts = ["BM25 (plain)" if args.plain else "BM25"]
+    if args.dense >= 1:
+        parts = ["dense"]
+    elif args.dense > 0:
+        parts.append(f"dense (lambda={args.dense})")
     if args.prf != "off":
         if s.last.prf_applied:
             parts.append(f"feedback (+ {', '.join(s.last.added_terms)})")

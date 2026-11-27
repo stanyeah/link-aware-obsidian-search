@@ -5,6 +5,7 @@ Each note becomes a Note with:
     title   file name without ".md"       e.g. "Templates"
     aliases from frontmatter `aliases:`
     text    searchable body text (frontmatter, code and link syntax removed)
+    headings  text of the note's level 1-3 headings (#, ##, ###)
     links   ids of OTHER notes this note links to (resolved, deduplicated)
 
 Link resolution follows Obsidian's rules as closely as practical:
@@ -30,6 +31,7 @@ class Note:
     aliases: list[str] = field(default_factory=list)
     text: str = ""
     links: set[str] = field(default_factory=set)
+    headings: list[str] = field(default_factory=list)
 
 
 @dataclass
@@ -51,6 +53,7 @@ HTML_TAG = re.compile(
     r"h[1-6]|center|font|blockquote|del|ins|code|pre|svg|path)\b[^<>]*/?>",
     re.IGNORECASE)
 WIKILINK = re.compile(r"!?\[\[([^\]]+?)\]\]")
+HEADING = re.compile(r"^#{1,3}[ \t]+(.+?)[ \t#]*$", re.MULTILINE)
 MD_LINK = re.compile(r"!?\[([^\]]*)\]\(([^)\s]+?\.md)(#[^)]*)?\)")
 
 
@@ -181,6 +184,7 @@ def load_vault(path: str | Path) -> Vault:
             aliases=aliases,
             text=body.strip(),
             links=links,
+            headings=HEADING.findall(body),
         )
 
     return Vault(notes=notes, unresolved_links=unresolved)
