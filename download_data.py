@@ -14,6 +14,9 @@ Creates:
     data/obsidian-help/   (markdown notes only, original folder structure)
 """
 
+
+from __future__ import annotations
+
 import shutil
 import subprocess
 import sys

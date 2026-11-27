@@ -12,6 +12,9 @@ Tokens are lowercased, stopwords removed, then Porter-stemmed (porter.py), so
 "importing", "imports" and "imported" all match "import".
 """
 
+
+from __future__ import annotations
+
 import math
 import re
 from collections import Counter
@@ -53,21 +56,33 @@ class BM25:
         self.avgdl = sum(self.lengths) / max(self.N, 1)
         self.idf = {t: math.log((self.N - n + 0.5) / (n + 0.5) + 1) for t, n in df.items()}
 
-    def score(self, query: str) -> dict[str, float]:
-        """Return {note_id: score} for every note matching at least one term."""
-        terms = tokenize(query)
+        self.index = {nid: i for i, nid in enumerate(self.ids)}
+
+    @staticmethod
+    def query_terms(query: str) -> dict[str, float]:
+        """'sync sync phone' -> {'sync': 2.0, 'phone': 1.0}"""
+        return {t: float(c) for t, c in Counter(tokenize(query)).items()}
+
+    def score(self, query: str | dict[str, float]) -> dict[str, float]:
+        """Return {note_id: score} for every note matching at least one term.
+
+        `query` is either text or weighted terms {term: weight}; weighted terms
+        are what query expansion (feedback.py) produces. A term's contribution
+        is multiplied by its weight.
+        """
+        terms = self.query_terms(query) if isinstance(query, str) else query
         scores: dict[str, float] = {}
         for i, counts in enumerate(self.tf):
             s = 0.0
             norm = self.k1 * (1 - self.b + self.b * self.lengths[i] / self.avgdl)
-            for t in terms:
+            for t, w in terms.items():
                 f = counts.get(t, 0)
                 if f:
-                    s += self.idf[t] * f * (self.k1 + 1) / (f + norm)
+                    s += w * self.idf[t] * f * (self.k1 + 1) / (f + norm)
             if s > 0:
                 scores[self.ids[i]] = s
         return scores
 
-    def search(self, query: str, k: int = 10) -> list[tuple[str, float]]:
+    def search(self, query: str | dict[str, float], k: int = 10) -> list[tuple[str, float]]:
         ranked = sorted(self.score(query).items(), key=lambda x: -x[1])
         return ranked[:k]

@@ -1,9 +1,8 @@
 """Step 4: run every method on every query and pool the top results.
 
-Runs (top `k` from each):
-    BM25 only
-    BM25 + in-degree  at each alpha in ALPHAS
-    BM25 + PageRank   at each alpha in ALPHAS
+Runs (top `k` from each): every configuration in runs.py, i.e. BM25, the v1
+global priors (in-degree, PageRank), and the v2 methods (HITS, feedback), with
+the link-prior families run at each alpha.
 
 The pool for a query = all unique notes from those top-k lists. Notes are
 shuffled so you can't tell which method found them (blind judging).
@@ -18,21 +17,16 @@ Creates:
     pool.json   {query_id: [note ids to judge]}
 """
 
+
+from __future__ import annotations
+
 import json
 import random
 from pathlib import Path
 
 from queries import load_queries
+from runs import ALPHAS, all_runs
 from search import Searcher
-
-ALPHAS = [0.1, 0.2, 0.3, 0.5]
-
-
-def runs(alphas):
-    yield "none", 0.0
-    for prior in ("indegree", "pagerank"):
-        for a in alphas:
-            yield prior, a
 
 
 def main() -> None:
@@ -56,8 +50,9 @@ def main() -> None:
     added = 0
     for q in queries:
         found: set[str] = set()
-        for prior, alpha in runs(args.alphas):
-            found.update(nid for nid, _ in searcher.search(q.text, prior, alpha, k=args.k))
+        for run in all_runs(args.alphas):
+            found.update(nid for nid, _ in searcher.search(q.text, run.prior, run.alpha,
+                                                           k=args.k, prf=run.prf))
         if q.target:
             if q.target not in searcher.notes:
                 print(f"  warning: {q.id} target {q.target!r} is not a note id")
@@ -71,7 +66,7 @@ def main() -> None:
 
     out.write_text(json.dumps(pool, indent=1))
     sizes = [len(v) for v in pool.values()]
-    n_runs = 1 + 2 * len(args.alphas)
+    n_runs = len(all_runs(args.alphas))
     print(f"{len(queries)} queries x {n_runs} runs, top {args.k} each")
     print(f"pool: {sum(sizes)} notes to judge ({added} new), "
           f"{min(sizes)}-{max(sizes)} per query, avg {sum(sizes) / len(sizes):.1f}")

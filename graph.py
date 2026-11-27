@@ -10,6 +10,9 @@ Both are query-independent ("priors") and normalized to 0..1 so they can be
 mixed with normalized BM25 scores.
 """
 
+
+from __future__ import annotations
+
 import math
 
 
@@ -19,6 +22,27 @@ def in_degree(notes: dict) -> dict[str, int]:
         for dest in note.links:
             deg[dest] += 1
     return deg
+
+
+def in_links(notes: dict) -> dict[str, set[str]]:
+    """Reverse index: note id -> ids of notes that link to it."""
+    rev: dict[str, set[str]] = {nid: set() for nid in notes}
+    for note in notes.values():
+        for dest in note.links:
+            rev[dest].add(note.id)
+    return rev
+
+
+def hubs(notes: dict, min_in: int = 30, min_out: int = 20) -> set[str]:
+    """Navigation hubs: notes linked from or linking to a large part of the vault.
+
+    In the Obsidian Help vault this is ~4% of notes (Settings, Command palette,
+    Core plugins, ...). A link to or through one of these says little about
+    whether two notes share a topic.
+    """
+    deg_in = in_degree(notes)
+    return {nid for nid, note in notes.items()
+            if deg_in[nid] >= min_in or len(note.links) >= min_out}
 
 
 def pagerank(notes: dict, d: float = 0.85, tol: float = 1e-10, max_iter: int = 200) -> dict[str, float]:

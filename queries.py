@@ -4,6 +4,9 @@ Format: one query per line, TAB-separated, lines starting with # ignored.
     id <TAB> type <TAB> query text <TAB> intended target (known-item only)
 """
 
+
+from __future__ import annotations
+
 from dataclasses import dataclass
 from pathlib import Path
 

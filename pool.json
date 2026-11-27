@@ -14,7 +14,12 @@
   "Contributing to Obsidian/Style guide",
   "Files and folders/Manage notes",
   "Plugins/Canvas",
-  "Editing and formatting/Properties"
+  "Editing and formatting/Properties",
+  "Obsidian Sync/Sync settings and selective syncing",
+  "Obsidian Sync/Troubleshoot Obsidian Sync",
+  "Bases/Layouts/Table view",
+  "Obsidian Sync/Security and privacy",
+  "Obsidian Sync/Frequently asked questions"
  ],
  "q02": [
   "Import notes/Import from Apple Notes",
@@ -37,7 +42,9 @@
   "Import notes/Import from Samsung Notes",
   "Editing and formatting/Properties",
   "Obsidian Publish/Permalinks",
-  "Import notes/Import Textbundle files"
+  "Import notes/Import Textbundle files",
+  "Import notes/Import from Craft",
+  "Import notes/Import from Airtable"
  ],
  "q03": [
   "Obsidian Publish/Security and privacy",
@@ -50,12 +57,21 @@
   "Obsidian Web Clipper/Introduction to Obsidian Web Clipper",
   "Obsidian Sync/Frequently asked questions",
   "Licenses and payment/Refund policy",
-  "Obsidian Sync/Status icon and messages"
+  "Obsidian Sync/Status icon and messages",
+  "Help and support"
  ],
  "q04": [
   "Licenses and payment/Education and non-profit discount",
   "Licenses and payment/Refund policy",
-  "Licenses and payment/Introduction to licenses and payment"
+  "Licenses and payment/Introduction to licenses and payment",
+  "Teams/Commercial license",
+  "Licenses and payment/Catalyst license",
+  "Extending Obsidian/Community directory",
+  "Help and support",
+  "Licenses and payment/Obsidian Credit",
+  "Obsidian Sync/Status icon and messages",
+  "Obsidian Sync/Frequently asked questions",
+  "Licenses and payment/Sales tax"
  ],
  "q05": [
   "Extending Obsidian/CSS snippets",
@@ -72,7 +88,9 @@
   "Bases/Layouts/Kanban view",
   "Import notes/Import from Samsung Notes",
   "Editing and formatting/Basic formatting syntax",
-  "Linking notes and files/Internal links"
+  "Linking notes and files/Internal links",
+  "Plugins/Canvas",
+  "Extending Obsidian/Community plugins"
  ],
  "q06": [
   "Obsidian Web Clipper/Filters",
@@ -94,7 +112,10 @@
   "Plugins/Search",
   "Linking notes and files/Internal links",
   "Licenses and payment/Education and non-profit discount",
-  "Obsidian Publish/Publish your content"
+  "Obsidian Publish/Publish your content",
+  "Licenses and payment/Refund policy",
+  "Bases/Bases syntax",
+  "Editing and formatting/Basic formatting syntax"
  ],
  "q07": [
   "Obsidian Publish/Analytics",
@@ -129,7 +150,13 @@
   "Getting started/Update Obsidian",
   "Import notes/Import from Apple Notes",
   "Obsidian Sync/Introduction to Obsidian Sync",
-  "Obsidian Sync/Troubleshoot Obsidian Sync"
+  "Obsidian Sync/Troubleshoot Obsidian Sync",
+  "Obsidian Sync/Collaborate on a shared vault",
+  "Obsidian Sync/Upgrade Sync encryption",
+  "Plugins/File recovery",
+  "Obsidian Sync/Sync settings and selective syncing",
+  "Obsidian Sync/Local and remote vaults",
+  "Obsidian Sync/Security and privacy"
  ],
  "q09": [
   "Obsidian Sync/Introduction to Obsidian Sync",
@@ -162,7 +189,13 @@
   "Editing and formatting/Basic formatting syntax",
   "Obsidian Sync/Introduction to Obsidian Sync",
   "Editing and formatting/Editing shortcuts",
-  "Editing and formatting/HTML content"
+  "Editing and formatting/HTML content",
+  "Plugins/Graph view",
+  "Extending Obsidian/Skills",
+  "Extending Obsidian/Obsidian CLI",
+  "Extending Obsidian/Community plugins",
+  "Obsidian Web Clipper/Filters",
+  "Editing and formatting/Callouts"
  ],
  "q11": [
   "Plugins/Command palette",
@@ -180,7 +213,11 @@
   "Files and folders/Manage notes",
   "Obsidian Sync/Version history",
   "Plugins/Search",
-  "Obsidian Publish/Customize your site"
+  "Obsidian Publish/Customize your site",
+  "User interface/Drag and drop",
+  "User interface/Sidebar",
+  "Getting started/Glossary",
+  "Obsidian Sync/Troubleshoot Obsidian Sync"
  ],
  "q12": [
   "Licenses and payment/Education and non-profit discount",
@@ -199,7 +236,10 @@
   "Bases/Formulas",
   "Getting started/Update Obsidian",
   "Extending Obsidian/Community plugins",
-  "Bases/Functions"
+  "Bases/Functions",
+  "Obsidian Web Clipper/Filters",
+  "Obsidian Sync/Troubleshoot Obsidian Sync",
+  "Plugins/Random note"
  ],
  "q13": [
   "Extending Obsidian/Obsidian CLI",
@@ -214,7 +254,10 @@
   "Plugins/Core plugins",
   "Obsidian/Obsidian for iOS and iPadOS",
   "Plugins/Daily notes",
-  "Plugins/Templates"
+  "Plugins/Templates",
+  "Obsidian Sync/Troubleshoot Obsidian Sync",
+  "Obsidian Sync/Sync settings and selective syncing",
+  "Obsidian Sync/Version history"
  ],
  "q14": [
   "Bases/Functions",
@@ -234,7 +277,12 @@
   "Plugins/File recovery",
   "Bases/Views",
   "Files and folders/Configuration folder",
-  "Obsidian Web Clipper/Variables"
+  "Obsidian Web Clipper/Variables",
+  "Bases/Introduction to Bases",
+  "Bases/Layouts/Map view",
+  "Obsidian/Obsidian for iOS and iPadOS",
+  "Getting started/Mobile app",
+  "Obsidian Sync/Troubleshoot Obsidian Sync"
  ],
  "q15": [
   "Files and folders/Manage vaults",
@@ -254,7 +302,15 @@
   "Getting started/Sync your notes across devices",
   "Editing and formatting/Attachments",
   "Obsidian/Obsidian for iOS and iPadOS",
-  "Teams/Deploy Obsidian across your team"
+  "Teams/Deploy Obsidian across your team",
+  "Obsidian Sync/Local and remote vaults",
+  "Obsidian Sync/Version history",
+  "Import notes/Import Textbundle files",
+  "Import notes/Import from Roam Research",
+  "Import notes/Import HTML files",
+  "Getting started/Import notes",
+  "Import notes/Import CSV files",
+  "Obsidian Sync/Sync settings and selective syncing"
  ],
  "q16": [
   "Editing and formatting/Properties",
@@ -272,7 +328,13 @@
   "Plugins/Core plugins",
   "Obsidian Web Clipper/Clip web pages",
   "Extending Obsidian/Community plugins",
-  "Import notes/Import from Microsoft OneNote"
+  "Import notes/Import from Microsoft OneNote",
+  "Contributing to Obsidian/Developers",
+  "Obsidian Web Clipper/Highlighter",
+  "User interface/Tabs",
+  "Obsidian Web Clipper/Interpreter",
+  "Obsidian Web Clipper/Variables",
+  "Obsidian Web Clipper/Templates"
  ],
  "q17": [
   "Plugins/Note composer",
@@ -292,7 +354,17 @@
   "Plugins/Daily notes",
   "Plugins/Backlinks",
   "Files and folders/Symbolic links and junctions",
-  "User interface/Settings"
+  "User interface/Settings",
+  "Obsidian/Credits",
+  "Plugins/File explorer",
+  "Files and folders/Manage notes",
+  "User interface/Tabs",
+  "Obsidian/About Obsidian",
+  "Linking notes and files/Internal links",
+  "Bases/Layouts/Map view",
+  "Import notes/Import from Airtable",
+  "Getting started/Import notes",
+  "User interface/More options menu"
  ],
  "q18": [
   "Obsidian Sync/Local and remote vaults",
@@ -312,7 +384,12 @@
   "Obsidian Sync/Plans and storage limits",
   "Licenses and payment/Education and non-profit discount",
   "User interface/Appearance",
-  "Import notes/Import from Airtable"
+  "Import notes/Import from Airtable",
+  "Obsidian Sync/Sync settings and selective syncing",
+  "Obsidian Sync/Status icon and messages",
+  "Obsidian Sync/Troubleshoot Obsidian Sync",
+  "Obsidian Sync/Version history",
+  "Extending Obsidian/Obsidian Headless"
  ],
  "q19": [
   "Plugins/Search",
@@ -327,7 +404,9 @@
   "Bases/Views",
   "Editing and formatting/Folding",
   "Contributing to Obsidian/Style guide",
-  "Editing and formatting/Basic formatting syntax"
+  "Editing and formatting/Basic formatting syntax",
+  "Linking notes and files/Embed files",
+  "Editing and formatting/Callouts"
  ],
  "q20": [
   "Plugins/Outgoing links",
@@ -345,7 +424,12 @@
   "Plugins/File explorer",
   "Getting started/Sync your notes across devices",
   "Linking notes and files/Embed files",
-  "User interface/More options menu"
+  "User interface/More options menu",
+  "Editing and formatting/Basic formatting syntax",
+  "User interface/Drag and drop",
+  "Bases/Bases syntax",
+  "User interface/Sidebar",
+  "Plugins/Bookmarks"
  ],
  "q21": [
   "Editing and formatting/Properties",
@@ -365,7 +449,16 @@
   "User interface/Settings",
   "Plugins/Search",
   "Import notes/Importer",
-  "Getting started/Link notes"
+  "Getting started/Link notes",
+  "Obsidian Web Clipper/Filters",
+  "Editing and formatting/Basic formatting syntax",
+  "Plugins/Canvas",
+  "Import notes/Import CSV files",
+  "Linking notes and files/Embed files",
+  "Bases/Layouts/Table view",
+  "Bases/Bases syntax",
+  "Bases/Formulas",
+  "Bases/Layouts/Cards view"
  ],
  "q22": [
   "Obsidian Sync/Introduction to Obsidian Sync",
@@ -383,7 +476,10 @@
   "Plugins/Word count",
   "Editing and formatting/Editing shortcuts",
   "Import notes/Import HTML files",
-  "Obsidian/About Obsidian"
+  "Obsidian/About Obsidian",
+  "Linking notes and files/Internal links",
+  "Linking notes and files/Embed files",
+  "Bases/Layouts/Table view"
  ],
  "q23": [
   "Obsidian Publish/Customize your site",
@@ -403,7 +499,11 @@
   "Editing and formatting/HTML content",
   "Bases/Layouts/Map view",
   "User interface/Settings",
-  "Extending Obsidian/CSS snippets"
+  "Extending Obsidian/CSS snippets",
+  "Obsidian Sync/Frequently asked questions",
+  "Obsidian Sync/Set up Obsidian Sync",
+  "Obsidian Sync/Collaborate on a shared vault",
+  "Obsidian Sync/Version history"
  ],
  "q24": [
   "User interface/Status bar",
@@ -420,7 +520,11 @@
   "Obsidian Web Clipper/Clip web pages",
   "Obsidian Sync/Set up Obsidian Sync",
   "User interface/Settings",
-  "Plugins/Slides"
+  "Plugins/Slides",
+  "Obsidian Web Clipper/Reader",
+  "Bases/Formulas",
+  "Bases/Functions",
+  "Linking notes and files/Aliases"
  ],
  "q25": [
   "Obsidian Sync/Set up Obsidian Sync",
@@ -438,7 +542,10 @@
   "Import notes/Importer",
   "Help and support",
   "Obsidian Publish/Permalinks",
-  "Extending Obsidian/Community directory"
+  "Extending Obsidian/Community directory",
+  "Home",
+  "Obsidian Sync/Sync regions",
+  "Getting started/Import notes"
  ],
  "q26": [
   "Teams/Obsidian for teams",
@@ -455,7 +562,9 @@
   "Obsidian Web Clipper/Introduction to Obsidian Web Clipper",
   "Obsidian Publish/Security and privacy",
   "Obsidian Sync/Sync regions",
-  "User interface/Settings"
+  "User interface/Settings",
+  "Obsidian Sync/Plans and storage limits",
+  "Obsidian Sync/Frequently asked questions"
  ],
  "q27": [
   "Bases/Layouts/Kanban view",
@@ -469,7 +578,11 @@
   "Teams/Commercial license",
   "Plugins/Core plugins",
   "Obsidian Sync/Introduction to Obsidian Sync",
-  "Bases/Views"
+  "Bases/Views",
+  "Bases/Introduction to Bases",
+  "Obsidian Sync/Set up Obsidian Sync",
+  "Getting started/Import notes",
+  "Obsidian Sync/Local and remote vaults"
  ],
  "q28": [
   "Linking notes and files/Internal links",
@@ -484,7 +597,11 @@
   "Obsidian Publish/Troubleshoot Obsidian Publish",
   "User interface/Settings",
   "Obsidian Publish/Introduction to Obsidian Publish",
-  "User interface/Hotkeys"
+  "User interface/Hotkeys",
+  "Linking notes and files/PDFs",
+  "User interface/Appearance",
+  "Extending Obsidian/Community plugins",
+  "Teams/Deploy Obsidian across your team"
  ],
  "q29": [
   "Licenses and payment/Education and non-profit discount",
@@ -499,7 +616,10 @@
   "Licenses and payment/Introduction to licenses and payment",
   "Plugins/Core plugins",
   "Obsidian Web Clipper/Templates",
-  "Import notes/Import from Apple Journal"
+  "Import notes/Import from Apple Journal",
+  "Bases/Layouts/Kanban view",
+  "Obsidian Publish/Introduction to Obsidian Publish",
+  "Obsidian Web Clipper/Clip web pages"
  ],
  "q30": [
   "Import notes/Import from Samsung Notes",
@@ -517,7 +637,10 @@
   "Import notes/Import from Microsoft OneNote",
   "Import notes/Import from Apple Notes",
   "Import notes/Importer templates",
-  "Import notes/Import from Bear"
+  "Import notes/Import from Bear",
+  "Import notes/Import from Airtable",
+  "Import notes/Import from Notion",
+  "Import notes/Import Textbundle files"
  ],
  "q31": [
   "Plugins/Core plugins",
@@ -535,7 +658,10 @@
   "Extending Obsidian/Obsidian Headless",
   "Obsidian/Obsidian for iOS and iPadOS",
   "Teams/Syncing for teams",
-  "Plugins/Backlinks"
+  "Plugins/Backlinks",
+  "Obsidian Publish/SEO",
+  "Teams/Publishing for teams",
+  "Obsidian Publish/Set up Obsidian Publish"
  ],
  "q32": [
   "Obsidian Sync/Local and remote vaults",
@@ -554,7 +680,11 @@
   "Teams/Syncing for teams",
   "Obsidian Sync/Introduction to Obsidian Sync",
   "Getting started/Back up your Obsidian files",
-  "Obsidian Sync/Sync settings and selective syncing"
+  "Obsidian Sync/Sync settings and selective syncing",
+  "Obsidian Sync/Security and privacy",
+  "Obsidian Sync/Set up Obsidian Sync",
+  "Obsidian Sync/Switch to Obsidian Sync",
+  "Obsidian Sync/Version history"
  ],
  "q33": [
   "Editing and formatting/Basic formatting syntax",
@@ -572,7 +702,11 @@
   "Getting started/Link notes",
   "Plugins/Core plugins",
   "Plugins/Canvas",
-  "Obsidian/Community code of conduct"
+  "Obsidian/Community code of conduct",
+  "User interface/More options menu",
+  "Bases/Formulas",
+  "User interface/Tabs",
+  "Plugins/File explorer"
  ],
  "q34": [
   "Obsidian Publish/Media files",
@@ -610,7 +744,23 @@
   "Plugins/Core plugins",
   "Home",
   "Obsidian Publish/Introduction to Obsidian Publish",
-  "Editing and formatting/Properties"
+  "Editing and formatting/Properties",
+  "Obsidian Sync/Troubleshoot Obsidian Sync",
+  "Plugins/Canvas",
+  "Obsidian Web Clipper/Interpreter",
+  "Obsidian Web Clipper/Variables",
+  "Obsidian Web Clipper/Logic",
+  "Obsidian Web Clipper/Troubleshoot Web Clipper",
+  "Obsidian Sync/Local and remote vaults",
+  "Obsidian Web Clipper/Templates",
+  "Obsidian Sync/Collaborate on a shared vault",
+  "Obsidian Sync/Security and privacy",
+  "Obsidian Web Clipper/Filters",
+  "Obsidian Sync/Plans and storage limits",
+  "Obsidian Web Clipper/Highlighter",
+  "Obsidian Sync/Frequently asked questions",
+  "Obsidian Sync/Sync settings and selective syncing",
+  "Obsidian Web Clipper/Clip web pages"
  ],
  "q36": [
   "Obsidian/2-factor authentication",
@@ -629,7 +779,8 @@
   "Import notes/Import from Notion",
   "Plugins/Core plugins",
   "Obsidian Sync/Set up Obsidian Sync",
-  "User interface/Tabs"
+  "User interface/Tabs",
+  "Plugins/Canvas"
  ],
  "q37": [
   "Plugins/Core plugins",
@@ -648,7 +799,9 @@
   "Extending Obsidian/Plugin security",
   "Help and support",
   "Teams/Obsidian for teams",
-  "User interface/Hotkeys"
+  "User interface/Hotkeys",
+  "Obsidian Sync/Security and privacy",
+  "Getting started/Back up your Obsidian files"
  ],
  "q38": [
   "Plugins/Core plugins",
@@ -665,7 +818,12 @@
   "Obsidian Sync/Switch to Obsidian Sync",
   "Files and folders/Symbolic links and junctions",
   "Plugins/File recovery",
-  "Plugins/Canvas"
+  "Plugins/Canvas",
+  "Obsidian Sync/Security and privacy",
+  "Obsidian Sync/Local and remote vaults",
+  "Obsidian Sync/Plans and storage limits",
+  "Obsidian Sync/Version history",
+  "Import notes/Import from Logseq"
  ],
  "q39": [
   "Import notes/Import from Notion",
@@ -683,7 +841,10 @@
   "Plugins/Unique note creator",
   "Obsidian Web Clipper/Introduction to Obsidian Web Clipper",
   "Import notes/Importer templates",
-  "Import notes/Import from Airtable"
+  "Import notes/Import from Airtable",
+  "Extending Obsidian/Obsidian CLI",
+  "Bases/Views",
+  "Extending Obsidian/Obsidian URI"
  ],
  "q40": [
   "Bases/Introduction to Bases",
@@ -702,6 +863,12 @@
   "Import notes/Import CSV files",
   "Editing and formatting/HTML content",
   "Import notes/Import Markdown files",
-  "Plugins/Core plugins"
+  "Plugins/Core plugins",
+  "Linking notes and files/Embed files",
+  "Import notes/Import from Notion",
+  "Editing and formatting/Advanced formatting syntax",
+  "Extending Obsidian/Skills",
+  "Bases/Views",
+  "Getting started/Import notes"
  ]
 }

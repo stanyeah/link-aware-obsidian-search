@@ -1,49 +1,99 @@
-"""Link-aware search: BM25 fused with a link-graph prior.
+"""Link-aware search: BM25, optional query expansion, and a link-graph prior.
 
-    final(q, d) = (1 - alpha) * BM25_norm(q, d) + alpha * prior(d)
+Pipeline for one query:
+    1. Feedback (optional, feedback.py): expand the query with terms from
+       BM25's top 3 notes.   prf = "off" | "always" | "gated"
+       "gated" expands only when those notes are linked to each other.
+    2. BM25 on the (expanded) query; keep the top `depth` notes.
+    3. Fusion with a link prior:
+           final(q, d) = (1 - alpha) * BM25_norm(q, d) + alpha * prior(d)
+       BM25_norm  BM25 divided by the best BM25 score for this query (0..1)
+       prior      "indegree" | "pagerank": global, the same for every query
+                  "hits": authority within this query's base set (hits.py)
+       alpha      0 = pure BM25, 1 = pure link score
 
-    BM25_norm  BM25 divided by the best BM25 score for this query (0..1)
-    prior      normalized in-degree or PageRank (0..1), see graph.py
-    alpha      0 = pure BM25, 1 = pure link importance
-
-Only BM25's top `depth` notes are reranked. Without this cutoff, a heavily
-linked note with almost no text match could still reach the top.
+Only BM25's top `depth` notes are reranked, so a heavily linked note with
+almost no text match can't reach the top.
 
 Usage:
     python search.py "how do i sync my phone"
-    python search.py "how do i sync my phone" --prior pagerank --alpha 0.2
+    python search.py "infinite whiteboard" --prf gated --prior hits --alpha 0.2
 """
 
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
 from bm25 import BM25
-from graph import priors
+from feedback import is_coherent, rocchio
+from graph import hubs, in_links, priors
+from hits import query_authority
 from vault_parser import load_vault
 
-PRIORS = ("none", "indegree", "pagerank")
+PRIORS = ("none", "indegree", "pagerank", "hits")
+PRF_MODES = ("off", "always", "gated")
+
+
+@dataclass
+class SearchInfo:
+    """What happened inside the last search (for the CLI and the evaluation)."""
+    prf_applied: bool = False
+    coherent: bool | None = None
+    added_terms: list[str] = field(default_factory=list)
 
 
 class Searcher:
-    def __init__(self, vault_path: str, k1: float = 1.2, b: float = 0.75, title_weight: int = 3):
-        vault = load_vault(vault_path)
-        self.notes = vault.notes
+    def __init__(self, vault_path: str, k1: float = 1.2, b: float = 0.75, title_weight: int = 3,
+                 prf_docs: int = 3, prf_terms: int = 5, prf_beta: float = 0.5,
+                 hits_root: int = 20, hits_max_in: int = 5):
+        self.notes = load_vault(vault_path).notes
         self.bm25 = BM25(self.notes.values(), k1=k1, b=b, title_weight=title_weight)
         self.priors = priors(self.notes)
+        self.in_links = in_links(self.notes)
+        self.hubs = hubs(self.notes)
+        self.prf_docs, self.prf_terms, self.prf_beta = prf_docs, prf_terms, prf_beta
+        self.hits_root, self.hits_max_in = hits_root, hits_max_in
+        self.last = SearchInfo()
 
-    def search(self, query: str, prior: str = "none", alpha: float = 0.0,
-               k: int = 10, depth: int = 100) -> list[tuple[str, float]]:
+    def expand(self, query: str, mode: str) -> dict[str, float]:
+        terms = self.bm25.query_terms(query)
+        self.last = SearchInfo()
+        if mode == "off":
+            return terms
+        top = [nid for nid, _ in self.bm25.search(terms, k=self.prf_docs)]
+        if len(top) < 2:
+            return terms
+        self.last.coherent = is_coherent(self.notes, self.in_links, top, self.hubs)
+        if mode == "gated" and not self.last.coherent:
+            return terms
+        expanded, added = rocchio(self.bm25, terms, top, self.prf_terms, self.prf_beta)
+        self.last.prf_applied, self.last.added_terms = True, added
+        return expanded
+
+    def search(self, query: str, prior: str = "none", alpha: float = 0.0, k: int = 10,
+               depth: int = 100, prf: str = "off") -> list[tuple[str, float]]:
         if prior not in PRIORS:
             raise ValueError(f"prior must be one of {PRIORS}")
+        if prf not in PRF_MODES:
+            raise ValueError(f"prf must be one of {PRF_MODES}")
         if not 0.0 <= alpha <= 1.0:
             raise ValueError("alpha must be between 0 and 1")
 
-        candidates = self.bm25.search(query, k=depth)
+        terms = self.expand(query, prf)
+        candidates = self.bm25.search(terms, k=depth)
         if not candidates:
             return []
         if prior == "none" or alpha == 0:
             return candidates[:k]
 
+        if prior == "hits":
+            link = query_authority(self.notes, self.in_links, candidates,
+                                   self.hits_root, self.hits_max_in, skip=self.hubs)
+        else:
+            link = self.priors[prior]
         best = candidates[0][1]
-        link = self.priors[prior]
-        fused = [(nid, (1 - alpha) * s / best + alpha * link[nid]) for nid, s in candidates]
+        fused = [(nid, (1 - alpha) * s / best + alpha * link.get(nid, 0.0)) for nid, s in candidates]
         fused.sort(key=lambda x: -x[1])
         return fused[:k]
 
@@ -56,11 +106,21 @@ if __name__ == "__main__":
     ap.add_argument("--vault", default="data/obsidian-help")
     ap.add_argument("--prior", choices=PRIORS, default="none")
     ap.add_argument("--alpha", type=float, default=0.0)
+    ap.add_argument("--prf", choices=PRF_MODES, default="off",
+                    help="query expansion from top results: off, always, or gated by links")
     ap.add_argument("-k", type=int, default=10)
     args = ap.parse_args()
 
     s = Searcher(args.vault)
-    label = "BM25 only" if args.prior == "none" or args.alpha == 0 else f"BM25 + {args.prior} (alpha={args.alpha})"
-    print(f"{label}\n")
-    for rank, (nid, score) in enumerate(s.search(args.query, args.prior, args.alpha, args.k), 1):
+    results = s.search(args.query, args.prior, args.alpha, args.k, prf=args.prf)
+    parts = ["BM25"]
+    if args.prf != "off":
+        if s.last.prf_applied:
+            parts.append(f"feedback (+ {', '.join(s.last.added_terms)})")
+        else:
+            parts.append("feedback skipped: top results not linked")
+    if args.prior != "none" and args.alpha > 0:
+        parts.append(f"{args.prior} (alpha={args.alpha})")
+    print(" + ".join(parts) + "\n")
+    for rank, (nid, score) in enumerate(results, 1):
         print(f"{rank:>3}. {score:7.3f}  {nid}")

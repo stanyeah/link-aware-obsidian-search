@@ -3,7 +3,7 @@
 CS 410 (Text Information Systems), Fall 2026 course project. Stan Lee (sl170).
 
 Search for Obsidian-style markdown vaults that combines BM25 text ranking with
-the vault's `[[wikilink]]` graph. Pure Python 3.10+, no external libraries
+the vault's `[[wikilink]]` graph. Pure Python 3.8+, no external libraries
 (matplotlib is optional, only for the evaluation plot).
 
 > **Status:** work in progress. This snapshot (tag `v1-global-prior`) is the

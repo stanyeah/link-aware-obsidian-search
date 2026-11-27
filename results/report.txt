@@ -1,59 +1,47 @@
-40 queries (24 known-item, 16 topic), 625 judgments
-no relevant note judged (left out of nDCG): q27
+40 queries (24 known-item, 16 topic), 792 judgments
 no note graded 2 (left out of MRR): q25, q27
-unjudged notes in a top 10 count as not relevant; coverage column shows how many were judged
 
-method      alpha   nDCG@10     MRR   known   topic  judged@10
-bm25          0.0     0.596   0.554   0.589   0.608      100%
-indegree     0.05     0.608   0.559   0.595   0.629       99%
-indegree      0.1     0.606   0.555   0.594   0.626      100%
-indegree     0.15     0.608   0.554   0.606   0.611      100%
-indegree      0.2     0.607   0.555   0.606   0.608      100%
-indegree     0.25     0.598   0.525   0.594   0.606      100%
-indegree      0.3     0.590   0.511   0.582   0.604      100%
-indegree      0.4     0.559   0.468   0.547   0.579      100%
-indegree      0.5     0.516   0.447   0.497   0.545      100%
-indegree      0.7     0.330   0.248   0.278   0.413       77%
-indegree      1.0     0.179   0.112   0.154   0.220       56%
-pagerank     0.05     0.613   0.562   0.606   0.625       99%
-pagerank      0.1     0.607   0.558   0.595   0.626      100%
-pagerank     0.15     0.608   0.545   0.603   0.616      100%
-pagerank      0.2     0.601   0.531   0.599   0.604      100%
-pagerank     0.25     0.600   0.533   0.594   0.610      100%
-pagerank      0.3     0.591   0.524   0.589   0.595      100%
-pagerank      0.4     0.552   0.484   0.540   0.572      100%
-pagerank      0.5     0.494   0.408   0.490   0.501      100%
-pagerank      0.7     0.308   0.206   0.265   0.376       78%
-pagerank      1.0     0.171   0.092   0.148   0.206       55%
+Summary (nDCG@10 and MRR at each family's best alpha; LOO = alpha chosen without the scored query)
+method            ver       alpha  nDCG@10    MRR  known  topic    LOO  vs BM25      p     W/L/T  judged
+BM25              baseline      -    0.561  0.555  0.580  0.531  0.561   +0.000    nan         -    100%
+In-degree         v1         0.05    0.568  0.559  0.579  0.551  0.545   -0.016  0.110   7/14/19    100%
+PageRank          v1         0.05    0.575  0.562  0.590  0.553  0.575   +0.015  0.213   12/6/22    100%
+HITS              v2         0.05    0.574  0.571  0.601  0.533  0.567   +0.006  0.594   9/10/21    100%
+PRF always        v2            -    0.571  0.553  0.576  0.563  0.571   +0.010  0.585   18/15/7    100%
+PRF gated         v2            -    0.576  0.542  0.590  0.556  0.576   +0.016  0.299   12/7/21    100%
+PRF gated + HITS  v2         0.05    0.581  0.545  0.598  0.555  0.557   -0.004  0.827  13/13/14    100%
+  vs BM25, p and W/L/T compare the LOO scores with BM25 (randomization test, 10k trials)
 
-Best alpha per prior vs BM25 (nDCG@10)
-  indegree  best alpha=0.05  nDCG@10 0.608 vs 0.596 (diff +0.012, p=0.319); wins/losses/ties vs BM25: 11/8/20
-            leave-one-out nDCG@10 0.575 (alpha chosen without the scored query; -0.021 vs BM25)
-  pagerank  best alpha=0.05  nDCG@10 0.613 vs 0.596 (diff +0.017, p=0.212); wins/losses/ties vs BM25: 10/8/21
-            leave-one-out nDCG@10 0.608 (alpha chosen without the scored query; +0.011 vs BM25)
+Feedback gate: does 'top 3 results are linked' pick the queries where feedback helps?
+  gate on (linked)       23 queries: always-on feedback changes nDCG by +0.027 on average (helped 12, hurt 7, same 4)
+  gate off (not linked)  17 queries: always-on feedback changes nDCG by -0.012 on average (helped 6, hurt 8, same 3)
 
-Largest losses vs BM25 (best PageRank run): what jumped above the answer
-  q13 "autogenerate daily note"  nDCG 0.80 -> 0.74
-      moved up past better notes: Core plugins (grade 0, rank new->10)
-  q10 "multi line editing"  nDCG 0.39 -> 0.33
-      moved up past better notes: Manage sites (grade 0, rank 6->4); Settings (grade 0, rank 7->5)
-  q30 "importing notes from other apps"  nDCG 1.00 -> 0.96
-      moved up past better notes: Importer templates (grade 1, rank new->9)
-  q40 "markdown formatting cheat sheet"  nDCG 0.38 -> 0.34
-      moved up past better notes: Settings (grade 0, rank new->10)
-  q33 "linking notes together"  nDCG 0.62 -> 0.59
-      moved up past better notes: Embed files (grade 0, rank new->9)
+Largest losses vs BM25 for the best v2 method (PRF gated)
+  q02 "import notes from notion"  nDCG 0.95 -> 0.77; feedback added: csv, column, airtabl, migrat, remnot
+      moved up (not relevant): Import from Airtable, Import from Craft   dropped out of top 10 (relevant): Import from Google Keep, Import Textbundle files
+  q09 "set keyboard shortcuts for commands"  nDCG 0.95 -> 0.78; feedback added: hotkei, cursor, insert, extend, cut
+      moved up (not relevant): Tabs   dropped out of top 10 (relevant): -
+  q38 "back up my vault"  nDCG 0.62 -> 0.47; feedback added: deprec, class, convert, convers, drive
+      moved up (not relevant): Format converter, Symbolic links and junctions, Import from Logseq   dropped out of top 10 (relevant): -
+  q11 "open note in new window"  nDCG 0.95 -> 0.88; feedback added: tab, pop, drag, move, explor
+      moved up (not relevant): Drag and drop, Manage vaults, Glossary   dropped out of top 10 (relevant): Appearance
+  q35 "obsidian addons"  nDCG 0.29 -> 0.22; feedback added: snap, download, packag, clipper, termin
+      moved up (not relevant): Home, Obsidian Headless, Clip web pages   dropped out of top 10 (relevant): Introduction to Obsidian Publish
 
 plot saved: results/alpha_sweep.png
 
-Agreement with second assessor (qrels_claude.tsv, 625 shared judgments)
-  exact grade match 80.2%, relevant-vs-not match 84.2%
-  Cohen's kappa 0.472, linearly weighted kappa 0.604
+Agreement with second assessor (qrels_claude.tsv, 792 shared judgments)
+  exact grade match 81.8%, relevant-vs-not match 85.6%
+  Cohen's kappa 0.472, linearly weighted kappa 0.597
   confusion (rows = primary, cols = second):  0    1    2
-                                        0   434   30    0 
-                                        1    66   26    3 
-                                        2     3   22   41 
-  same runs scored with the second assessor's judgments (nDCG@10):
-    bm25      alpha=0.0   0.594
-    indegree  alpha=0.05  0.609
-    pagerank  alpha=0.05  0.613
+                                        0   574   34    0 
+                                        1    75   31    5 
+                                        2     5   25   43 
+  each family's best run scored with the second assessor's judgments (nDCG@10):
+    BM25                     0.575
+    In-degree @0.05          0.584
+    PageRank @0.05           0.588
+    HITS @0.05               0.586
+    PRF always               0.575
+    PRF gated                0.572
+    PRF gated + HITS @0.05   0.583

@@ -14,6 +14,9 @@ Link resolution follows Obsidian's rules as closely as practical:
     the linking note's own folder, then the one with the shortest path.
 """
 
+
+from __future__ import annotations
+
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -40,6 +43,13 @@ FRONTMATTER = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.DOTALL)
 CODE_BLOCK = re.compile(r"```.*?```|~~~.*?~~~", re.DOTALL)
 INLINE_CODE = re.compile(r"`[^`\n]*`")
 HTML_COMMENT = re.compile(r"<!--.*?-->|%%.*?%%", re.DOTALL)
+# HTML tags (keep the text between them). Only real HTML element names, so
+# placeholders such as <name> or <path> in the docs are left alone.
+HTML_TAG = re.compile(
+    r"</?(?:a|b|i|u|s|em|strong|span|div|p|br|hr|img|iframe|video|audio|source|sup|sub|"
+    r"small|mark|kbd|details|summary|ul|ol|li|table|thead|tbody|tr|td|th|"
+    r"h[1-6]|center|font|blockquote|del|ins|code|pre|svg|path)\b[^<>]*/?>",
+    re.IGNORECASE)
 WIKILINK = re.compile(r"!?\[\[([^\]]+?)\]\]")
 MD_LINK = re.compile(r"!?\[([^\]]*)\]\(([^)\s]+?\.md)(#[^)]*)?\)")
 
@@ -132,6 +142,7 @@ def load_vault(path: str | Path) -> Vault:
         body = CODE_BLOCK.sub(" ", body)
         body = INLINE_CODE.sub(" ", body)
         body = HTML_COMMENT.sub(" ", body)
+        body = HTML_TAG.sub(" ", body)
 
         links: set[str] = set()
 

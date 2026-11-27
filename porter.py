@@ -10,6 +10,9 @@ PorterStemmer(mode=ORIGINAL_ALGORITHM).
 Input must be a lowercase word.
 """
 
+
+from __future__ import annotations
+
 from functools import lru_cache
 
 VOWELS = set("aeiou")

@@ -19,6 +19,9 @@ Keys:  0 / 1 / 2   grade      m  show more text      u  undo last
        s  skip for now       q  save and quit
 """
 
+
+from __future__ import annotations
+
 import json
 import re
 import textwrap
