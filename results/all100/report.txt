@@ -35,7 +35,7 @@ Largest losses vs BM25 for the best v3 method (Hybrid (lambda=0.7))
   q47 "video embedding inside note"  nDCG 0.93 -> 0.59
       moved up (not relevant): Accepted file formats, Glossary, Canvas   dropped out of top 10 (relevant): -
 
-plot saved: results_all/alpha_sweep.png
+plot saved: results/all100/alpha_sweep.png
 
 Agreement with second assessor (qrels.tsv)
   queries.tsv: 792 shared judgments, exact match 81.8%, relevant-vs-not 85.6%, kappa 0.472, weighted kappa 0.597

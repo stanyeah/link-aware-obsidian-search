@@ -35,4 +35,4 @@ Largest losses vs BM25 for the best v3 method (Hybrid + HITS (alpha=0.2))
   q62 "change the url of a published page"  nDCG 0.56 -> 0.43
       moved up (not relevant): Manage sites, Headless Publish, Customize your site   dropped out of top 10 (relevant): SEO
 
-plot saved: results_new60/alpha_sweep.png
+plot saved: results/new60/alpha_sweep.png

@@ -21,10 +21,10 @@ Also reports
     - agreement with a second assessor (--qrels2), Cohen's kappa
 
 Usage:
-    python evaluate.py --qrels2 qrels_claude.tsv                 # original 40, human
-    python evaluate.py --queries queries.tsv queries_new.tsv \
-        --qrels qrels_claude.tsv --qrels2 qrels.tsv --out results_all   # all 100
-Creates results/ with results.csv, per_query.csv, alpha_sweep.png, report.txt
+    python evaluate.py                       # main result: 100 queries -> results/all100/
+    python evaluate.py --queries queries.tsv --qrels qrels.tsv \
+        --qrels2 qrels_claude.tsv --out results/orig40_human   # original 40, human judgments
+Writes results.csv, per_query.csv, alpha_sweep.png and report.txt to --out.
 """
 
 
@@ -106,16 +106,18 @@ def main() -> None:
     import argparse
 
     ap = argparse.ArgumentParser(description="Evaluate all methods.")
-    ap.add_argument("--queries", nargs="+", default=["queries.tsv"])
+    ap.add_argument("--queries", nargs="+", default=["queries.tsv", "queries_new.tsv"])
     ap.add_argument("--vault", default="data/obsidian-help")
-    ap.add_argument("--qrels", default="qrels.tsv")
-    ap.add_argument("--qrels2", help="second assessor's judgments, for agreement")
+    ap.add_argument("--qrels", default="qrels_claude.tsv",
+                    help="judgments to score against (default: full set, all 100 queries)")
+    ap.add_argument("--qrels2", default="qrels.tsv",
+                    help="second assessor's judgments, for agreement (\"\" to skip)")
     ap.add_argument("--no-dense", action="store_true", help="skip dense runs")
-    ap.add_argument("--out", default="results")
+    ap.add_argument("--out", default="results/all100")
     args = ap.parse_args()
 
     out = Path(args.out)
-    out.mkdir(exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     report: list[str] = []
 
     def say(line: str = "") -> None:

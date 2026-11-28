@@ -102,6 +102,10 @@ class DenseIndex:
         if use_cache and embedder is None and cache_file.exists():
             self.vecs = np.load(cache_file)
         else:
+            if embedder is None:
+                import sys
+                print(f"Embedding {len(texts)} chunks with {model} (first run only; "
+                      "the model downloads once, ~70 MB)...", file=sys.stderr)
             self.vecs = normalize_rows(self.embedder(texts))
             if use_cache and embedder is None:
                 cache_file.parent.mkdir(parents=True, exist_ok=True)

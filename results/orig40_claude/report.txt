@@ -35,4 +35,4 @@ Largest losses vs BM25 for the best v3 method (Hybrid (lambda=0.7))
   q09 "set keyboard shortcuts for commands"  nDCG 0.97 -> 0.81
       moved up (not relevant): Style guide, Clip web pages, Folding   dropped out of top 10 (relevant): -
 
-plot saved: results_orig40_claude/alpha_sweep.png
+plot saved: results/orig40_claude/alpha_sweep.png

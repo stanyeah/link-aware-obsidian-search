@@ -64,7 +64,7 @@ def main() -> None:
     import argparse
 
     ap = argparse.ArgumentParser(description="Judge pooled results.")
-    ap.add_argument("--queries", nargs="+", default=["queries.tsv"])
+    ap.add_argument("--queries", nargs="+", default=["queries.tsv", "queries_new.tsv"])
     ap.add_argument("--vault", default="data/obsidian-help")
     ap.add_argument("--pool", default="pool.json")
     ap.add_argument("--qrels", default="qrels.tsv")

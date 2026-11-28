@@ -43,7 +43,7 @@ def main() -> None:
     import argparse
 
     ap = argparse.ArgumentParser(description="Build the judging pool.")
-    ap.add_argument("--queries", nargs="+", default=["queries.tsv"])
+    ap.add_argument("--queries", nargs="+", default=["queries.tsv", "queries_new.tsv"])
     ap.add_argument("--vault", default="data/obsidian-help")
     ap.add_argument("--out", default="pool.json")
     ap.add_argument("-k", type=int, default=10, help="top-k taken from each run")

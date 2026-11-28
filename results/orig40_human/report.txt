@@ -35,4 +35,18 @@ Largest losses vs BM25 for the best v3 method (Hybrid (lambda=0.7))
   q30 "importing notes from other apps"  nDCG 0.80 -> 0.65
       moved up (not relevant): Import from Evernote, Import from Tomboy and Gnote   dropped out of top 10 (relevant): Import from Logseq, Import from Apple Journal
 
-plot saved: results_orig40_human/alpha_sweep.png
+plot saved: results/orig40_human/alpha_sweep.png
+
+Agreement with second assessor (qrels_claude.tsv)
+  queries.tsv: 792 shared judgments, exact match 81.8%, relevant-vs-not 85.6%, kappa 0.472, weighted kappa 0.597
+  each family's best run scored with the second assessor's judgments (nDCG@10):
+    BM25 (plain)                             0.565
+    BM25                                     0.536
+    PageRank (alpha=0.2)                     0.539
+    HITS (alpha=0.2)                         0.537
+    PRF gated                                0.520
+    Dense                                    0.629
+    Hybrid (lambda=0.7)                      0.687
+    Hybrid + HITS (alpha=0.1)                0.655
+    Hybrid + PRF gated                       0.624
+    Hybrid + PRF gated + HITS (alpha=0.1)    0.642

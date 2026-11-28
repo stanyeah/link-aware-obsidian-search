@@ -1,0 +1,4 @@
+# Core search and evaluation need only the Python standard library (3.8+).
+# Optional extras:
+fastembed>=0.3     # dense / hybrid retrieval (Python 3.10+); downloads BAAI/bge-small-en-v1.5 once
+matplotlib         # the alpha-sweep plot in evaluate.py
